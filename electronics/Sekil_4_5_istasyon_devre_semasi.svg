@@ -1,0 +1,438 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1800" height="1200" fill="white"/>
+<rect x="40" y="72" width="120" height="72" rx="0" stroke="#111" stroke-width="1.6" fill="#fafafa"/>
+<text x="100" y="98" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">12 V / 5 A</text>
+<text x="100" y="116" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">adaptör</text>
+<text x="100" y="134" font-family="DejaVu Sans" font-size="10" text-anchor="middle" font-weight="normal" fill="#555">(+ iç, – dış)</text>
+<line x1="160" y1="100" x2="200" y2="100" stroke="#111" stroke-width="1.6"/>
+<line x1="160" y1="130" x2="200" y2="130" stroke="#111" stroke-width="1.6"/>
+<rect x="200" y="76" width="80" height="64" rx="0" stroke="#111" stroke-width="1.6" fill="#fafafa"/>
+<text x="240" y="98" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#111">J1</text>
+<text x="240" y="113" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="normal" fill="#111">DC jak</text>
+<text x="240" y="127" font-family="DejaVu Sans" font-size="10" text-anchor="middle" font-weight="normal" fill="#555">5,5×2,1</text>
+<text x="206" y="104" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#111">+</text>
+<text x="206" y="134" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#111">–</text>
+<line x1="280" y1="130" x2="300" y2="130" stroke="#111" stroke-width="1.6"/>
+<line x1="300" y1="130" x2="300" y2="150" stroke="#111" stroke-width="1.6"/>
+<line x1="300" y1="150" x2="300" y2="160" stroke="#111" stroke-width="1.6"/>
+<line x1="290" y1="160" x2="310" y2="160" stroke="#111" stroke-width="1.8"/>
+<line x1="294" y1="164" x2="306" y2="164" stroke="#111" stroke-width="1.8"/>
+<line x1="297.5" y1="168" x2="302.5" y2="168" stroke="#111" stroke-width="1.8"/>
+<line x1="280" y1="100" x2="330" y2="100" stroke="#111" stroke-width="1.6"/>
+<rect x="330" y="92" width="60" height="16" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="330" y1="100" x2="390" y2="100" stroke="#111" stroke-width="1.6"/>
+<text x="360" y="84" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="bold" fill="#111">F1  2 A</text>
+<text x="360" y="124" font-family="DejaVu Sans" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#555">5×20 cam, kablolu yuva</text>
+<line x1="390" y1="100" x2="450" y2="100" stroke="#111" stroke-width="1.6"/>
+<polyline points="450,88 450,112 476,100 450,88" stroke="#111" stroke-width="1.6" fill="#111" stroke-linejoin="round"/>
+<line x1="476" y1="88" x2="476" y2="112" stroke="#111" stroke-width="2.4"/>
+<text x="463" y="82" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="bold" fill="#111">D1 1N5822</text>
+<text x="463" y="128" font-family="DejaVu Sans" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#555">seri (A→K)</text>
+<line x1="476" y1="100" x2="560" y2="100" stroke="#111" stroke-width="1.6"/>
+<circle cx="566" cy="100" r="4" fill="white" stroke="#111" stroke-width="1.6"/>
+<circle cx="624" cy="100" r="4" fill="white" stroke="#111" stroke-width="1.6"/>
+<line x1="562" y1="105" x2="628" y2="105" stroke="#111" stroke-width="2.4"/>
+<line x1="595" y1="105" x2="595" y2="122" stroke="#111" stroke-width="1.6" stroke-dasharray="3,3"/>
+<path d="M 580 130 Q 595 116 610 130 Z" fill="#b3261e" stroke="#b3261e"/>
+<text x="595" y="84" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="bold" fill="#111">S1 acil stop</text>
+<text x="595" y="146" font-family="DejaVu Sans" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#555">Emas, 1 NC</text>
+<line x1="628" y1="100" x2="760" y2="100" stroke="#b3261e" stroke-width="2.2"/>
+<circle cx="760" cy="100" r="3.5" fill="#111"/>
+<text x="690" y="90" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">VM (+12 V)</text>
+<line x1="760" y1="100" x2="760" y2="660" stroke="#b3261e" stroke-width="2.2"/>
+<circle cx="760" cy="170" r="3.5" fill="#111"/>
+<line x1="760" y1="170" x2="830" y2="170" stroke="#b3261e" stroke-width="2.2"/>
+<line x1="830" y1="170" x2="830" y2="188.0" stroke="#111" stroke-width="1.6"/>
+<rect x="825" y="188.0" width="10" height="26" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="830" y1="214.0" x2="830" y2="232" stroke="#111" stroke-width="1.6"/>
+<text x="839" y="199.0" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">R4</text>
+<text x="839" y="211.0" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">10 kΩ</text>
+<circle cx="830" cy="235" r="3.5" fill="#111"/>
+<line x1="830" y1="232" x2="830" y2="238" stroke="#111" stroke-width="1.6"/>
+<line x1="830" y1="235" x2="860" y2="235" stroke="#111" stroke-width="1.6"/>
+<polyline points="860,235 868,227.0 938.8,227.0 938.8,243.0 868,243.0 860,235" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="902.4" y="239.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">ESTOP_SNS</text>
+<line x1="830" y1="238" x2="830" y2="251.0" stroke="#111" stroke-width="1.6"/>
+<rect x="825" y="251.0" width="10" height="26" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="830" y1="277.0" x2="830" y2="290" stroke="#111" stroke-width="1.6"/>
+<text x="839" y="262.0" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">R5</text>
+<text x="839" y="274.0" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">3,3 kΩ</text>
+<line x1="830" y1="290" x2="830" y2="300" stroke="#111" stroke-width="1.6"/>
+<line x1="820" y1="300" x2="840" y2="300" stroke="#111" stroke-width="1.8"/>
+<line x1="824" y1="304" x2="836" y2="304" stroke="#111" stroke-width="1.8"/>
+<line x1="827.5" y1="308" x2="832.5" y2="308" stroke="#111" stroke-width="1.8"/>
+<rect x="330" y="320" width="230" height="240" rx="0" stroke="#111" stroke-width="2" fill="#f6f8fb"/>
+<text x="435.0" y="344" font-family="DejaVu Sans" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111">U1 — MKS TMC2209 V2.0</text>
+<text x="435.0" y="361" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f4e9c">(PAN)</text>
+<text x="372" y="528" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">MS1, MS2 → GND</text>
+<text x="372" y="541" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">dişi pin başlığına takılı</text>
+<line x1="500" y1="320" x2="500" y2="280" stroke="#b3261e" stroke-width="2.2"/>
+<text x="494" y="314" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">VM</text>
+<line x1="500" y1="280" x2="760" y2="280" stroke="#b3261e" stroke-width="2.2"/>
+<circle cx="760" cy="280" r="3.5" fill="#111"/>
+<circle cx="600" cy="280" r="3.5" fill="#111"/>
+<circle cx="690" cy="280" r="3.5" fill="#111"/>
+<line x1="600" y1="280" x2="600" y2="298" stroke="#111" stroke-width="1.6"/>
+<line x1="590" y1="298" x2="610" y2="298" stroke="#111" stroke-width="2.2"/>
+<path d="M 590 307 Q 600 301 610 307" stroke="#111" stroke-width="2.2" fill="none"/>
+<text x="615" y="295" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="normal" fill="#111">+</text>
+<line x1="600" y1="305" x2="600" y2="316" stroke="#111" stroke-width="1.6"/>
+<line x1="600" y1="316" x2="600" y2="326" stroke="#111" stroke-width="1.6"/>
+<line x1="590" y1="326" x2="610" y2="326" stroke="#111" stroke-width="1.8"/>
+<line x1="594" y1="330" x2="606" y2="330" stroke="#111" stroke-width="1.8"/>
+<line x1="597.5" y1="334" x2="602.5" y2="334" stroke="#111" stroke-width="1.8"/>
+<text x="585" y="298" font-family="DejaVu Sans" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">C1</text>
+<text x="585" y="310" font-family="DejaVu Sans" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">100 µF/35 V</text>
+<line x1="690" y1="280" x2="690" y2="298" stroke="#111" stroke-width="1.6"/>
+<line x1="680" y1="298" x2="700" y2="298" stroke="#111" stroke-width="2.2"/>
+<line x1="680" y1="305" x2="700" y2="305" stroke="#111" stroke-width="2.2"/>
+<line x1="690" y1="305" x2="690" y2="316" stroke="#111" stroke-width="1.6"/>
+<line x1="690" y1="316" x2="690" y2="326" stroke="#111" stroke-width="1.6"/>
+<line x1="680" y1="326" x2="700" y2="326" stroke="#111" stroke-width="1.8"/>
+<line x1="684" y1="330" x2="696" y2="330" stroke="#111" stroke-width="1.8"/>
+<line x1="687.5" y1="334" x2="692.5" y2="334" stroke="#111" stroke-width="1.8"/>
+<text x="704" y="298" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">C2</text>
+<text x="704" y="310" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">100 nF</text>
+<line x1="520" y1="560" x2="520" y2="570" stroke="#111" stroke-width="1.6"/>
+<line x1="520" y1="570" x2="520" y2="580" stroke="#111" stroke-width="1.6"/>
+<line x1="510" y1="580" x2="530" y2="580" stroke="#111" stroke-width="1.8"/>
+<line x1="514" y1="584" x2="526" y2="584" stroke="#111" stroke-width="1.8"/>
+<line x1="517.5" y1="588" x2="522.5" y2="588" stroke="#111" stroke-width="1.8"/>
+<text x="526" y="556" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="554" y="384" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">STEP</text>
+<line x1="560" y1="380" x2="600" y2="380" stroke="#111" stroke-width="1.6"/>
+<polyline points="600,380 608,372.0 671.6,372.0 671.6,388.0 608,388.0 600,380" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="638.8" y="384.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">STEP_PAN</text>
+<text x="554" y="414" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">DIR</text>
+<line x1="560" y1="410" x2="600" y2="410" stroke="#111" stroke-width="1.6"/>
+<polyline points="600,410 608,402.0 664.4,402.0 664.4,418.0 608,418.0 600,410" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="635.2" y="414.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">DIR_PAN</text>
+<text x="554" y="444" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">EN</text>
+<line x1="560" y1="440" x2="600" y2="440" stroke="#111" stroke-width="1.6"/>
+<polyline points="600,440 608,432.0 657.2,432.0 657.2,448.0 608,448.0 600,440" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="631.6" y="444.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">EN_MOT</text>
+<text x="554" y="474" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">PDN_UART</text>
+<line x1="560" y1="470" x2="590.0" y2="470" stroke="#111" stroke-width="1.6"/>
+<rect x="590.0" y="465" width="30" height="10" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="620.0" y1="470" x2="650" y2="470" stroke="#111" stroke-width="1.6"/>
+<text x="605.0" y="461" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">R1 1 kΩ</text>
+<polyline points="650,470 658,462.0 721.6,462.0 721.6,478.0 658,478.0 650,470" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="688.8" y="474.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">UART_PAN</text>
+<text x="554" y="504" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">VIO</text>
+<line x1="560" y1="500" x2="600" y2="500" stroke="#111" stroke-width="1.6"/>
+<polyline points="600,500 608,492.0 635.6,492.0 635.6,508.0 608,508.0 600,500" stroke="#b3261e" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="620.8" y="504.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="554" y="534" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<line x1="560" y1="530" x2="600" y2="530" stroke="#111" stroke-width="1.6"/>
+<line x1="600" y1="530" x2="600" y2="540" stroke="#111" stroke-width="1.6"/>
+<line x1="590" y1="540" x2="610" y2="540" stroke="#111" stroke-width="1.8"/>
+<line x1="594" y1="544" x2="606" y2="544" stroke="#111" stroke-width="1.8"/>
+<line x1="597.5" y1="548" x2="602.5" y2="548" stroke="#111" stroke-width="1.8"/>
+<rect x="240" y="386" width="34" height="128" rx="0" stroke="#111" stroke-width="1.6" fill="#fafafa"/>
+<text x="257" y="380" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#111">J2</text>
+<text x="257" y="526" font-family="DejaVu Sans" font-size="9" text-anchor="middle" font-weight="normal" fill="#555">KF2EDGR</text>
+<text x="257" y="537" font-family="DejaVu Sans" font-size="9" text-anchor="middle" font-weight="normal" fill="#555">2×2P</text>
+<circle cx="130" cy="450" r="56" fill="white" stroke="#111" stroke-width="2"/>
+<text x="130" y="459" font-family="DejaVu Sans" font-size="26" text-anchor="middle" font-weight="bold" fill="#111">M</text>
+<text x="130" y="526" font-family="DejaVu Sans" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111">M1 17HS3401</text>
+<text x="130" y="540" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">(pan motoru)</text>
+<text x="335" y="404" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">1A</text>
+<line x1="274" y1="400" x2="330" y2="400" stroke="#111" stroke-width="1.6"/>
+<circle cx="257" cy="400" r="3" fill="none" stroke="#111" stroke-width="1.2"/>
+<line x1="180" y1="400" x2="240" y2="400" stroke="#111" stroke-width="1.6"/>
+<text x="335" y="434" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">1B</text>
+<line x1="274" y1="430" x2="330" y2="430" stroke="#111" stroke-width="1.6"/>
+<circle cx="257" cy="430" r="3" fill="none" stroke="#111" stroke-width="1.2"/>
+<line x1="186" y1="430" x2="240" y2="430" stroke="#111" stroke-width="1.6"/>
+<text x="335" y="474" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">2A</text>
+<line x1="274" y1="470" x2="330" y2="470" stroke="#111" stroke-width="1.6"/>
+<circle cx="257" cy="470" r="3" fill="none" stroke="#111" stroke-width="1.2"/>
+<line x1="186" y1="470" x2="240" y2="470" stroke="#111" stroke-width="1.6"/>
+<text x="335" y="504" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">2B</text>
+<line x1="274" y1="500" x2="330" y2="500" stroke="#111" stroke-width="1.6"/>
+<circle cx="257" cy="500" r="3" fill="none" stroke="#111" stroke-width="1.2"/>
+<line x1="180" y1="500" x2="240" y2="500" stroke="#111" stroke-width="1.6"/>
+<text x="205" y="410" font-family="DejaVu Sans" font-size="9" text-anchor="middle" font-weight="normal" fill="#555">bobin A</text>
+<text x="205" y="514" font-family="DejaVu Sans" font-size="9" text-anchor="middle" font-weight="normal" fill="#555">bobin B</text>
+<rect x="330" y="700" width="230" height="240" rx="0" stroke="#111" stroke-width="2" fill="#f6f8fb"/>
+<text x="435.0" y="724" font-family="DejaVu Sans" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111">U2 — MKS TMC2209 V2.0</text>
+<text x="435.0" y="741" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#1f4e9c">(TILT)</text>
+<text x="372" y="908" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">MS1, MS2 → GND</text>
+<text x="372" y="921" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">dişi pin başlığına takılı</text>
+<line x1="500" y1="700" x2="500" y2="660" stroke="#b3261e" stroke-width="2.2"/>
+<text x="494" y="694" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">VM</text>
+<line x1="500" y1="660" x2="760" y2="660" stroke="#b3261e" stroke-width="2.2"/>
+<circle cx="760" cy="660" r="3.5" fill="#111"/>
+<circle cx="600" cy="660" r="3.5" fill="#111"/>
+<circle cx="690" cy="660" r="3.5" fill="#111"/>
+<line x1="600" y1="660" x2="600" y2="678" stroke="#111" stroke-width="1.6"/>
+<line x1="590" y1="678" x2="610" y2="678" stroke="#111" stroke-width="2.2"/>
+<path d="M 590 687 Q 600 681 610 687" stroke="#111" stroke-width="2.2" fill="none"/>
+<text x="615" y="675" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="normal" fill="#111">+</text>
+<line x1="600" y1="685" x2="600" y2="696" stroke="#111" stroke-width="1.6"/>
+<line x1="600" y1="696" x2="600" y2="706" stroke="#111" stroke-width="1.6"/>
+<line x1="590" y1="706" x2="610" y2="706" stroke="#111" stroke-width="1.8"/>
+<line x1="594" y1="710" x2="606" y2="710" stroke="#111" stroke-width="1.8"/>
+<line x1="597.5" y1="714" x2="602.5" y2="714" stroke="#111" stroke-width="1.8"/>
+<text x="585" y="678" font-family="DejaVu Sans" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">C3</text>
+<text x="585" y="690" font-family="DejaVu Sans" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">100 µF/35 V</text>
+<line x1="690" y1="660" x2="690" y2="678" stroke="#111" stroke-width="1.6"/>
+<line x1="680" y1="678" x2="700" y2="678" stroke="#111" stroke-width="2.2"/>
+<line x1="680" y1="685" x2="700" y2="685" stroke="#111" stroke-width="2.2"/>
+<line x1="690" y1="685" x2="690" y2="696" stroke="#111" stroke-width="1.6"/>
+<line x1="690" y1="696" x2="690" y2="706" stroke="#111" stroke-width="1.6"/>
+<line x1="680" y1="706" x2="700" y2="706" stroke="#111" stroke-width="1.8"/>
+<line x1="684" y1="710" x2="696" y2="710" stroke="#111" stroke-width="1.8"/>
+<line x1="687.5" y1="714" x2="692.5" y2="714" stroke="#111" stroke-width="1.8"/>
+<text x="704" y="678" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">C4</text>
+<text x="704" y="690" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">100 nF</text>
+<line x1="520" y1="940" x2="520" y2="950" stroke="#111" stroke-width="1.6"/>
+<line x1="520" y1="950" x2="520" y2="960" stroke="#111" stroke-width="1.6"/>
+<line x1="510" y1="960" x2="530" y2="960" stroke="#111" stroke-width="1.8"/>
+<line x1="514" y1="964" x2="526" y2="964" stroke="#111" stroke-width="1.8"/>
+<line x1="517.5" y1="968" x2="522.5" y2="968" stroke="#111" stroke-width="1.8"/>
+<text x="526" y="936" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="554" y="764" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">STEP</text>
+<line x1="560" y1="760" x2="600" y2="760" stroke="#111" stroke-width="1.6"/>
+<polyline points="600,760 608,752.0 678.8,752.0 678.8,768.0 608,768.0 600,760" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="642.4" y="764.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">STEP_TILT</text>
+<text x="554" y="794" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">DIR</text>
+<line x1="560" y1="790" x2="600" y2="790" stroke="#111" stroke-width="1.6"/>
+<polyline points="600,790 608,782.0 671.6,782.0 671.6,798.0 608,798.0 600,790" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="638.8" y="794.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">DIR_TILT</text>
+<text x="554" y="824" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">EN</text>
+<line x1="560" y1="820" x2="600" y2="820" stroke="#111" stroke-width="1.6"/>
+<polyline points="600,820 608,812.0 657.2,812.0 657.2,828.0 608,828.0 600,820" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="631.6" y="824.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">EN_MOT</text>
+<text x="554" y="854" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">PDN_UART</text>
+<line x1="560" y1="850" x2="590.0" y2="850" stroke="#111" stroke-width="1.6"/>
+<rect x="590.0" y="845" width="30" height="10" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="620.0" y1="850" x2="650" y2="850" stroke="#111" stroke-width="1.6"/>
+<text x="605.0" y="841" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">R2 1 kΩ</text>
+<polyline points="650,850 658,842.0 728.8,842.0 728.8,858.0 658,858.0 650,850" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="692.4" y="854.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">UART_TILT</text>
+<text x="554" y="884" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">VIO</text>
+<line x1="560" y1="880" x2="600" y2="880" stroke="#111" stroke-width="1.6"/>
+<polyline points="600,880 608,872.0 635.6,872.0 635.6,888.0 608,888.0 600,880" stroke="#b3261e" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="620.8" y="884.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="554" y="914" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<line x1="560" y1="910" x2="600" y2="910" stroke="#111" stroke-width="1.6"/>
+<line x1="600" y1="910" x2="600" y2="920" stroke="#111" stroke-width="1.6"/>
+<line x1="590" y1="920" x2="610" y2="920" stroke="#111" stroke-width="1.8"/>
+<line x1="594" y1="924" x2="606" y2="924" stroke="#111" stroke-width="1.8"/>
+<line x1="597.5" y1="928" x2="602.5" y2="928" stroke="#111" stroke-width="1.8"/>
+<rect x="240" y="766" width="34" height="128" rx="0" stroke="#111" stroke-width="1.6" fill="#fafafa"/>
+<text x="257" y="760" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#111">J3</text>
+<text x="257" y="906" font-family="DejaVu Sans" font-size="9" text-anchor="middle" font-weight="normal" fill="#555">KF2EDGR</text>
+<text x="257" y="917" font-family="DejaVu Sans" font-size="9" text-anchor="middle" font-weight="normal" fill="#555">2×2P</text>
+<circle cx="130" cy="830" r="56" fill="white" stroke="#111" stroke-width="2"/>
+<text x="130" y="839" font-family="DejaVu Sans" font-size="26" text-anchor="middle" font-weight="bold" fill="#111">M</text>
+<text x="130" y="906" font-family="DejaVu Sans" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111">M2 17HS3401</text>
+<text x="130" y="920" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">(tilt motoru)</text>
+<text x="335" y="784" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">1A</text>
+<line x1="274" y1="780" x2="330" y2="780" stroke="#111" stroke-width="1.6"/>
+<circle cx="257" cy="780" r="3" fill="none" stroke="#111" stroke-width="1.2"/>
+<line x1="180" y1="780" x2="240" y2="780" stroke="#111" stroke-width="1.6"/>
+<text x="335" y="814" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">1B</text>
+<line x1="274" y1="810" x2="330" y2="810" stroke="#111" stroke-width="1.6"/>
+<circle cx="257" cy="810" r="3" fill="none" stroke="#111" stroke-width="1.2"/>
+<line x1="186" y1="810" x2="240" y2="810" stroke="#111" stroke-width="1.6"/>
+<text x="335" y="854" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">2A</text>
+<line x1="274" y1="850" x2="330" y2="850" stroke="#111" stroke-width="1.6"/>
+<circle cx="257" cy="850" r="3" fill="none" stroke="#111" stroke-width="1.2"/>
+<line x1="186" y1="850" x2="240" y2="850" stroke="#111" stroke-width="1.6"/>
+<text x="335" y="884" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">2B</text>
+<line x1="274" y1="880" x2="330" y2="880" stroke="#111" stroke-width="1.6"/>
+<circle cx="257" cy="880" r="3" fill="none" stroke="#111" stroke-width="1.2"/>
+<line x1="180" y1="880" x2="240" y2="880" stroke="#111" stroke-width="1.6"/>
+<text x="205" y="790" font-family="DejaVu Sans" font-size="9" text-anchor="middle" font-weight="normal" fill="#555">bobin A</text>
+<text x="205" y="894" font-family="DejaVu Sans" font-size="9" text-anchor="middle" font-weight="normal" fill="#555">bobin B</text>
+<rect x="950" y="320" width="340" height="490" rx="0" stroke="#111" stroke-width="2.2" fill="#fbfbf7"/>
+<text x="1120.0" y="344" font-family="DejaVu Sans" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">U3 — STM32 NUCLEO-F446RE</text>
+<text x="1120.0" y="798" font-family="DejaVu Sans" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#555">pin adları CubeMX (STM32F446RETx, LQFP64) · ( ) Arduino başlığı</text>
+<text x="958" y="374" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">PA0 · TIM2_CH1 (A0)</text>
+<line x1="950" y1="370" x2="900" y2="370" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,370 892,362.0 828.4,362.0 828.4,378.0 892,378.0 900,370" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="861.2" y="374.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">STEP_PAN</text>
+<text x="958" y="404" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">PB0 · GPIO_Out (A3)</text>
+<line x1="950" y1="400" x2="900" y2="400" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,400 892,392.0 835.6,392.0 835.6,408.0 892,408.0 900,400" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="864.8" y="404.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">DIR_PAN</text>
+<text x="958" y="434" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">PA9 · USART1_TX (D8)</text>
+<line x1="950" y1="430" x2="900" y2="430" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,430 892,422.0 828.4,422.0 828.4,438.0 892,438.0 900,430" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="861.2" y="434.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">UART_PAN</text>
+<text x="958" y="494" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">PA6 · TIM3_CH1 (D12)</text>
+<line x1="950" y1="490" x2="900" y2="490" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,490 892,482.0 821.2,482.0 821.2,498.0 892,498.0 900,490" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="857.6" y="494.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">STEP_TILT</text>
+<text x="958" y="524" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">PC1 · GPIO_Out (A4)</text>
+<line x1="950" y1="520" x2="900" y2="520" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,520 892,512.0 828.4,512.0 828.4,528.0 892,528.0 900,520" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="861.2" y="524.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">DIR_TILT</text>
+<text x="958" y="554" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">PC6 · USART6_TX (CN10)</text>
+<line x1="950" y1="550" x2="900" y2="550" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,550 892,542.0 821.2,542.0 821.2,558.0 892,558.0 900,550" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="857.6" y="554.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">UART_TILT</text>
+<text x="958" y="614" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">PB5 · GPIO_Out (D4)</text>
+<line x1="950" y1="610" x2="900" y2="610" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,610 892,602.0 842.8,602.0 842.8,618.0 892,618.0 900,610" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="868.4" y="614.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">EN_MOT</text>
+<text x="958" y="674" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">PA8 · GPIO_EXTI8 (D7)</text>
+<line x1="950" y1="670" x2="900" y2="670" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,670 892,662.0 821.2,662.0 821.2,678.0 892,678.0 900,670" stroke="#1f4e9c" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="857.6" y="674.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4e9c">ESTOP_SNS</text>
+<text x="958" y="734" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">+3V3</text>
+<line x1="950" y1="730" x2="900" y2="730" stroke="#111" stroke-width="1.6"/>
+<polyline points="900,730 892,722.0 864.4,722.0 864.4,738.0 892,738.0 900,730" stroke="#b3261e" stroke-width="1.3" fill="#eef3fb" stroke-linejoin="round"/>
+<text x="879.2" y="734.2" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="958" y="764" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<line x1="950" y1="760" x2="910" y2="760" stroke="#111" stroke-width="1.6"/>
+<line x1="910" y1="760" x2="910" y2="770" stroke="#111" stroke-width="1.6"/>
+<line x1="900" y1="770" x2="920" y2="770" stroke="#111" stroke-width="1.8"/>
+<line x1="904" y1="774" x2="916" y2="774" stroke="#111" stroke-width="1.8"/>
+<line x1="907.5" y1="778" x2="912.5" y2="778" stroke="#111" stroke-width="1.8"/>
+<circle cx="930" cy="610" r="3.5" fill="#111"/>
+<line x1="930" y1="610" x2="930" y2="581.0" stroke="#111" stroke-width="1.6"/>
+<rect x="925" y="581.0" width="10" height="26" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="930" y1="607.0" x2="930" y2="578" stroke="#111" stroke-width="1.6"/>
+<line x1="921" y1="578" x2="939" y2="578" stroke="#b3261e" stroke-width="2"/>
+<text x="930" y="573" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="922" y="588" font-family="DejaVu Sans" font-size="10" text-anchor="end" font-weight="normal" fill="#111">R3 10 kΩ</text>
+<text x="958" y="444" font-family="DejaVu Sans Mono" font-size="9.5" text-anchor="start" font-weight="normal" fill="#666">  half-duplex</text>
+<text x="958" y="564" font-family="DejaVu Sans Mono" font-size="9.5" text-anchor="start" font-weight="normal" fill="#666">  half-duplex</text>
+<text x="1282" y="374" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">I2C1_SCL · PB8 (D15)</text>
+<text x="1282" y="404" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">I2C1_SDA · PB9 (D14)</text>
+<text x="1282" y="494" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">I2C2_SCL · PB10 (D6)</text>
+<text x="1282" y="524" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">I2C2_SDA · PB3 (D3)</text>
+<text x="1282" y="684" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">GPIO_EXTI7 · PC7 (D9)</text>
+<text x="1282" y="754" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="end" font-weight="normal" fill="#111">TIM4_CH1 PWM · PB6 (D10)</text>
+<line x1="1120" y1="320" x2="1120" y2="290" stroke="#111" stroke-width="1.6"/>
+<text x="1120" y="268" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">USB Mini-B (ST-LINK sanal seri port; USART2 = PA2/PA3)</text>
+<text x="1120" y="283" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#111">→ USB hub → dizüstü</text>
+<rect x="1480" y="340" width="250" height="90" rx="0" stroke="#111" stroke-width="2" fill="#f6f8fb"/>
+<text x="1488" y="374" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">SCL</text>
+<text x="1488" y="404" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">SDA</text>
+<text x="1615" y="360" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#111">U4 — AS5600 (pan)</text>
+<text x="1545" y="378" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">adres 0x36 · DIR → GND</text>
+<text x="1545" y="391" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">3,3 V: VDD5V–VDD3V3 köprülü</text>
+<text x="1545" y="404" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">400 kHz (Fast mode) · ≤ 30 cm</text>
+<line x1="1290" y1="370" x2="1480" y2="370" stroke="#111" stroke-width="1.6"/>
+<line x1="1290" y1="400" x2="1480" y2="400" stroke="#111" stroke-width="1.6"/>
+<circle cx="1350" cy="370" r="3.5" fill="#111"/>
+<line x1="1350" y1="370" x2="1350" y2="337.0" stroke="#111" stroke-width="1.6"/>
+<rect x="1345" y="337.0" width="10" height="26" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="1350" y1="363.0" x2="1350" y2="330" stroke="#111" stroke-width="1.6"/>
+<line x1="1341" y1="330" x2="1359" y2="330" stroke="#b3261e" stroke-width="2"/>
+<text x="1350" y="325" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="1358" y="346" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#111">R6 2,2 kΩ*</text>
+<circle cx="1420" cy="400" r="3.5" fill="#111"/>
+<line x1="1420" y1="400" x2="1420" y2="408.0" stroke="#111" stroke-width="1.6"/>
+<rect x="1415" y="408.0" width="10" height="26" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="1420" y1="434.0" x2="1420" y2="442" stroke="#111" stroke-width="1.6"/>
+<line x1="1411" y1="442" x2="1429" y2="442" stroke="#b3261e" stroke-width="2"/>
+<text x="1420" y="456" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="1430" y="422" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#111">R7 2,2 kΩ*</text>
+<line x1="1700" y1="340" x2="1700" y2="326" stroke="#111" stroke-width="1.6"/>
+<line x1="1691" y1="326" x2="1709" y2="326" stroke="#b3261e" stroke-width="2"/>
+<text x="1700" y="321" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<line x1="1700" y1="430" x2="1700" y2="434" stroke="#111" stroke-width="1.6"/>
+<line x1="1700" y1="434" x2="1700" y2="444" stroke="#111" stroke-width="1.6"/>
+<line x1="1690" y1="444" x2="1710" y2="444" stroke="#111" stroke-width="1.8"/>
+<line x1="1694" y1="448" x2="1706" y2="448" stroke="#111" stroke-width="1.8"/>
+<line x1="1697.5" y1="452" x2="1702.5" y2="452" stroke="#111" stroke-width="1.8"/>
+<rect x="1480" y="460" width="250" height="90" rx="0" stroke="#111" stroke-width="2" fill="#f6f8fb"/>
+<text x="1488" y="494" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">SCL</text>
+<text x="1488" y="524" font-family="DejaVu Sans Mono" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111">SDA</text>
+<text x="1615" y="480" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#111">U5 — AS5600 (tilt)</text>
+<text x="1545" y="498" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">adres 0x36 · DIR → GND</text>
+<text x="1545" y="511" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">3,3 V: VDD5V–VDD3V3 köprülü</text>
+<text x="1545" y="524" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#444">400 kHz (Fast mode) · ≤ 30 cm</text>
+<line x1="1290" y1="490" x2="1480" y2="490" stroke="#111" stroke-width="1.6"/>
+<line x1="1290" y1="520" x2="1480" y2="520" stroke="#111" stroke-width="1.6"/>
+<circle cx="1350" cy="490" r="3.5" fill="#111"/>
+<line x1="1350" y1="490" x2="1350" y2="457.0" stroke="#111" stroke-width="1.6"/>
+<rect x="1345" y="457.0" width="10" height="26" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="1350" y1="483.0" x2="1350" y2="450" stroke="#111" stroke-width="1.6"/>
+<line x1="1341" y1="450" x2="1359" y2="450" stroke="#b3261e" stroke-width="2"/>
+<text x="1350" y="445" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="1358" y="466" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#111">R8 2,2 kΩ*</text>
+<circle cx="1420" cy="520" r="3.5" fill="#111"/>
+<line x1="1420" y1="520" x2="1420" y2="528.0" stroke="#111" stroke-width="1.6"/>
+<rect x="1415" y="528.0" width="10" height="26" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="1420" y1="554.0" x2="1420" y2="562" stroke="#111" stroke-width="1.6"/>
+<line x1="1411" y1="562" x2="1429" y2="562" stroke="#b3261e" stroke-width="2"/>
+<text x="1420" y="576" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="1430" y="542" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#111">R9 2,2 kΩ*</text>
+<line x1="1660" y1="460" x2="1660" y2="446" stroke="#111" stroke-width="1.6"/>
+<line x1="1651" y1="446" x2="1669" y2="446" stroke="#b3261e" stroke-width="2"/>
+<text x="1660" y="441" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<line x1="1660" y1="550" x2="1660" y2="554" stroke="#111" stroke-width="1.6"/>
+<line x1="1660" y1="554" x2="1660" y2="564" stroke="#111" stroke-width="1.6"/>
+<line x1="1650" y1="564" x2="1670" y2="564" stroke="#111" stroke-width="1.8"/>
+<line x1="1654" y1="568" x2="1666" y2="568" stroke="#111" stroke-width="1.8"/>
+<line x1="1657.5" y1="572" x2="1662.5" y2="572" stroke="#111" stroke-width="1.8"/>
+<rect x="1310" y="596" width="250" height="236" rx="0" stroke="#888" stroke-width="1.4" fill="none" stroke-dasharray="7,5"/>
+<text x="1318" y="612" font-family="DejaVu Sans" font-size="10.5" text-anchor="start" font-weight="bold" fill="#888">YALNIZ İSTASYON 1</text>
+<line x1="1290" y1="680" x2="1490" y2="680" stroke="#0a7a3a" stroke-width="2.2"/>
+<circle cx="1490" cy="680" r="3.5" fill="#111"/>
+<line x1="1490" y1="680" x2="1600" y2="680" stroke="#0a7a3a" stroke-width="2.2"/>
+<text x="1505" y="672" font-family="DejaVu Sans Mono" font-size="11" text-anchor="start" font-weight="bold" fill="#0a7a3a">TRIG</text>
+<circle cx="1540" cy="680" r="3.5" fill="#111"/>
+<line x1="1540" y1="680" x2="1540" y2="645.0" stroke="#111" stroke-width="1.6"/>
+<rect x="1535" y="645.0" width="10" height="26" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="1540" y1="671.0" x2="1540" y2="636" stroke="#111" stroke-width="1.6"/>
+<line x1="1531" y1="636" x2="1549" y2="636" stroke="#b3261e" stroke-width="2"/>
+<text x="1540" y="631" font-family="DejaVu Sans Mono" font-size="11" text-anchor="middle" font-weight="bold" fill="#b3261e">3V3</text>
+<text x="1532" y="656" font-family="DejaVu Sans" font-size="10" text-anchor="end" font-weight="normal" fill="#111">R11 4,7 kΩ</text>
+<line x1="1290" y1="750" x2="1335.0" y2="750" stroke="#111" stroke-width="1.6"/>
+<rect x="1335.0" y="745" width="30" height="10" rx="0" stroke="#111" stroke-width="1.6" fill="white"/>
+<line x1="1365.0" y1="750" x2="1410" y2="750" stroke="#111" stroke-width="1.6"/>
+<text x="1350.0" y="741" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">R10 1 kΩ</text>
+<line x1="1410" y1="750" x2="1450" y2="750" stroke="#111" stroke-width="1.6"/>
+<circle cx="1472" cy="750" r="26" fill="none" stroke="#111" stroke-width="1.4"/>
+<line x1="1458" y1="735" x2="1458" y2="765" stroke="#111" stroke-width="2.6"/>
+<line x1="1450" y1="750" x2="1458" y2="750" stroke="#111" stroke-width="1.6"/>
+<line x1="1458" y1="744" x2="1490" y2="728" stroke="#111" stroke-width="1.6"/>
+<line x1="1490" y1="728" x2="1490" y2="680" stroke="#111" stroke-width="1.6"/>
+<line x1="1458" y1="756" x2="1490" y2="772" stroke="#111" stroke-width="1.6"/>
+<polyline points="1490,772 1478,771 1484,762 1490,772" stroke="#111" stroke-width="1.6" fill="#111" stroke-linejoin="round"/>
+<line x1="1490" y1="772" x2="1490" y2="790" stroke="#111" stroke-width="1.6"/>
+<line x1="1490" y1="790" x2="1490" y2="800" stroke="#111" stroke-width="1.6"/>
+<line x1="1480" y1="800" x2="1500" y2="800" stroke="#111" stroke-width="1.8"/>
+<line x1="1484" y1="804" x2="1496" y2="804" stroke="#111" stroke-width="1.8"/>
+<line x1="1487.5" y1="808" x2="1492.5" y2="808" stroke="#111" stroke-width="1.8"/>
+<text x="1505" y="754" font-family="DejaVu Sans" font-size="11" text-anchor="start" font-weight="bold" fill="#111">Q1</text>
+<text x="1505" y="767" font-family="DejaVu Sans" font-size="10" text-anchor="start" font-weight="normal" fill="#111">2N2222</text>
+<text x="1318" y="822" font-family="DejaVu Sans" font-size="9.5" text-anchor="start" font-weight="normal" fill="#555">açık kolektör: PWM yüksek → TRIG düşük</text>
+<rect x="1600" y="650" width="150" height="118" rx="0" stroke="#111" stroke-width="2" fill="#f6fbf7"/>
+<text x="1690" y="704" font-family="DejaVu Sans" font-size="12" text-anchor="middle" font-weight="bold" fill="#111">Kamera</text>
+<text x="1690" y="719" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">Arducam B0332</text>
+<text x="1690" y="733" font-family="DejaVu Sans" font-size="10" text-anchor="middle" font-weight="normal" fill="#444">harici tetik (3,3 V)</text>
+<text x="1690" y="755" font-family="DejaVu Sans" font-size="10" text-anchor="middle" font-weight="normal" fill="#444">USB → dizüstü</text>
+<text x="1606" y="684" font-family="DejaVu Sans Mono" font-size="10" text-anchor="start" font-weight="normal" fill="#111">TRIG</text>
+<line x1="1600" y1="740" x2="1590" y2="740" stroke="#111" stroke-width="1.6"/>
+<line x1="1590" y1="740" x2="1590" y2="780" stroke="#111" stroke-width="1.6"/>
+<line x1="1590" y1="780" x2="1590" y2="790" stroke="#111" stroke-width="1.6"/>
+<line x1="1580" y1="790" x2="1600" y2="790" stroke="#111" stroke-width="1.8"/>
+<line x1="1584" y1="794" x2="1596" y2="794" stroke="#111" stroke-width="1.8"/>
+<line x1="1587.5" y1="798" x2="1592.5" y2="798" stroke="#111" stroke-width="1.8"/>
+<text x="1606" y="744" font-family="DejaVu Sans Mono" font-size="10" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<circle cx="1570" cy="680" r="3.5" fill="#111"/>
+<line x1="1570" y1="680" x2="1570" y2="850" stroke="#0a7a3a" stroke-width="2.2"/>
+<rect x="1520" y="850" width="230" height="62" rx="0" stroke="#111" stroke-width="1.8" fill="#fafafa"/>
+<text x="1635" y="870" font-family="DejaVu Sans" font-size="11" text-anchor="middle" font-weight="bold" fill="#111">J4 → Cat6, 1 bükümlü çift</text>
+<text x="1635" y="885" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">TRIG + GND</text>
+<text x="1635" y="900" font-family="DejaVu Sans" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111">→ İstasyon 2 TRIG girişi</text>
+<line x1="1520" y1="895" x2="1500" y2="895" stroke="#111" stroke-width="1.6"/>
+<line x1="1500" y1="895" x2="1500" y2="905" stroke="#111" stroke-width="1.6"/>
+<line x1="1490" y1="905" x2="1510" y2="905" stroke="#111" stroke-width="1.8"/>
+<line x1="1494" y1="909" x2="1506" y2="909" stroke="#111" stroke-width="1.8"/>
+<line x1="1497.5" y1="913" x2="1502.5" y2="913" stroke="#111" stroke-width="1.8"/>
+<rect x="40" y="990" width="1720" height="180" rx="0" stroke="#999" stroke-width="1.2" fill="#fcfcfc"/>
+<text x="56" y="1016" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#111">1  Mavi etiketler aynı adlı noktaları birbirine bağlar. Tüm GND'ler ortaktır (adaptör –, sürücü GND, NUCLEO GND, kamera GND, Cat6 GND).</text>
+<text x="56" y="1039" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#111">2  USART1 ve USART6 CubeMX'te "Single Wire (Half-Duplex)" modunda; her sürücü kendi hattında (R1, R2 seri 1 kΩ), MS1 = MS2 = GND → UART adresi 0.</text>
+<text x="56" y="1062" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#111">3  TIM4_CH1 çıkış polaritesi "Low" seçilir: Q1 sinyali terslediği için TRIG darbesi yükselen kenarla başlar (kamera ve PC7 EXTI yükselen kenar).</text>
+<text x="56" y="1085" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#111">4  İstasyon 2: Q1, R10 ve R11 takılmaz; J4'ten gelen TRIG doğrudan kameraya ve PC7'ye gider. Hattın asıl çekme direnci R11'dir (İst. 1); İst. 2'de PC7 dahili pull-up'ı (~40 kΩ) açık: kablo çıkarsa hat boşta kalmaz.</text>
+<text x="56" y="1108" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#111">5  R3 sürücüleri MCU reset/boot süresince devre dışı tutar (EN aktif düşük). R4/R5: S1 açıkken ESTOP_SNS = 0 → yazılım motorları durdurur ve VM geri</text>
+<text x="56" y="1131" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#111">    geldiğinde TMC2209 yapılandırmasını UART'tan yeniden yükler.</text>
+<text x="56" y="1154" font-family="DejaVu Sans" font-size="12" text-anchor="start" font-weight="normal" fill="#111">6  I2C1/I2C2 Fast mode (400 kHz). * R6–R9: 2,2 kΩ (yoksa 2× 4,7 kΩ paralel). Modülde çekme direnci varsa paralel eşdeğer 1,5–2,5 kΩ olacak şekilde seçilir.</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiN2NiMzMzZC1iMjExLTQ3MzYtODQ1Mi0yOTAzZjNhOWVhNzUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBhP5fhSEaXmM07dtkBDHrEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5ZTY2ZmM3YS02NjMwLTRlMjktYjEwMy0yODY0ZDY2OTY1ZDVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9XzASUDlvVVR5hSKrdaSrQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggq1XNpcmLRJUiD/O/ewkmJZNuPY9mSMPmfeJepJFIjrukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaN7CWS8n4a6HBNJFXdCWI7cAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICGigkGk/dXycf09QKtIHwiZXv2Xz5773Qaz248OxKecZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0Gbl6Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmI3Y2IzMzNkLWIyMTEtNDczNi04NDUyLTI5MDNmM2E5ZWE3NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUyNmQ3ZDBhLTY0ODMtNDk2NC05Yzg3LWRmZDhjNjUxZDhmOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCrVc2lyYtElSIP8797CSYlk249j2ZIw+Z94l6kkUiOu6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggoYABT7RHnBpZEsCdqTBcqrx/9oJmwyCBCUs927z68KCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggtMFzw+73bODrxoFN3NuwQpM+3KrP3YNs9lE29tDSt+R0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJn9Y847IVuL0uvHlbvNJxZNAV/iWu1x9iucplR9hKfh+8AZ6TMEm6PEpqLmXMwE/4HOcPP+mPWu4fFE4GQAzTU=</c2pa:manifest></metadata></svg>
