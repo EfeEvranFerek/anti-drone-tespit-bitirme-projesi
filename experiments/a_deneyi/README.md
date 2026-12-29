@@ -10,11 +10,14 @@ B = 1 m ve B = 0,25 m, dokuzar nokta, nokta başına 30 kare. B = 0,5 m ölçül
 | `kontrol_lazer_*.csv`, `p1_lazer.csv` | Tekrar ölçümlerinin lazer değerleri |
 | `stereo_B100/`, `stereo_B025/` | Kalibrasyon sonuçları |
 | `bekleme_B100/`, `bekleme_B025/` | Bekleme (kayma) testleri |
+| `ana_analiz/` | Ana analiz ve rapordaki sonuçlar: `python ana_analiz/calistir_hepsi.py` |
 | `analiz/` | Bağımsız ikinci analiz: `python analiz/analiz.py` |
 
 Ham kareler boyutları nedeniyle depoda yoktur.
 
 ## Analiz sonucu
+
+Aşağıdaki sayılar ikinci analizdendir. Rapordaki değerler (bant 0,615–2,386, güç %16) `ana_analiz/` klasöründedir.
 
 - Ana karar (σ_ref = 7,5 mm): RMS(n) 0,92; bant 0,59–1,59; |n| > 3 yok: geçti.
 - P1'in ilk tekrarı atılırsa (σ_ref = 0,7 mm) RMS(n) 2,17 olur ve ölçüt sağlanmaz. Tekrar çiftleri 0,7 mm'yi desteklemiyor.
