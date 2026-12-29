@@ -1,0 +1,14 @@
+[sekiz]
+  süre 38 s | hız en çok 2.56 m/s, ort 1.69 | ivme en çok 3.3 m/s² | eğim en çok 19.0°
+  pervane itkisi 0.47–1.67 N (sınır 4.0 N), doyumda geçen süre %0.0
+  yörünge takip hatası RMS 31 mm, en çok 46 mm
+  yükseklik 1.80–2.60 m | duvar/tavan/zemine en yakın 1.80 m
+  ist1: uzaklık 4.09–7.59 m, 4–8 m aralığında %100
+  ist2: uzaklık 4.09–7.59 m, 4–8 m aralığında %100
+[rastgele]
+  süre 60 s | hız en çok 2.88 m/s, ort 1.29 | ivme en çok 6.5 m/s² | eğim en çok 34.4°
+  pervane itkisi 0.25–1.95 N (sınır 4.0 N), doyumda geçen süre %0.0
+  yörünge takip hatası RMS 50 mm, en çok 104 mm
+  yükseklik 1.48–2.96 m | duvar/tavan/zemine en yakın 1.48 m
+  ist1: uzaklık 4.51–7.51 m, 4–8 m aralığında %100
+  ist2: uzaklık 4.35–7.18 m, 4–8 m aralığında %100

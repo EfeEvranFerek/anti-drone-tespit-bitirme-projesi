@@ -1,0 +1,21 @@
+uçuş: 12846 kare, menzil 3.8–8.4 m | Monte Carlo: 4000 nokta
+
+Tek başına etkisi (200 kurulumun RMS'i; kusursuz ölçüm + yalnız bu hata):
+  kaynak                   1σ   uçuş  |  MC 4 m   6 m   8 m  (mm)
+  baz                2.00 mm      2.8 |    2.0   2.8   3.5
+  yukseklik          2.00 mm      1.0 |    1.0   1.1   1.0
+  yaw                0.04 °       8.9 |    5.0   8.5  13.5
+  tilt_sifir         0.04 °       3.3 |    2.5   3.3   4.2
+  egim               0.05 °       4.7 |    3.1   4.6   6.5
+  eksen_dikligi      0.05 °       1.5 |    1.4   1.8   2.2
+  odak               0.20 %       0.1 |    0.0   0.0   0.0
+  merkez             2.00 px      0.1 |    0.2   0.2   0.2
+  hand_eye           0.03 °       0.1 |    0.1   0.1   0.1
+  enkoder_gecikme    0.30 ms      0.7 |    0.0   0.0   0.0
+
+Uçuş, gerçek ölçümler (tespit + AS5600 + gimbal):
+  kalibrasyon kusursuz : RMS 10.6 mm
+  + bütün kalibrasyon  : kurulumların ortancası 13.7 mm, %90'ı 19.4 mm altında, en kötü 34.6 mm
+  MC 4 m (AS5600 + kalibrasyon): RMS 8.7 mm (kalibrasyonsuz 5.4)
+  MC 6 m (AS5600 + kalibrasyon): RMS 14.3 mm (kalibrasyonsuz 9.3)
+  MC 8 m (AS5600 + kalibrasyon): RMS 22.1 mm (kalibrasyonsuz 14.6)

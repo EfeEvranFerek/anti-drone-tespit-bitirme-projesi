@@ -1,0 +1,6 @@
+sıfır açıda var olan (sabit) temaslar: 4
+   ('ist1_altblok', 'ist1_mil_pan')
+   ('ist1_kol-1', 'ist1_mil_tilt')
+   ('ist1_kol1', 'ist1_mil_tilt')
+   ('ist1_kopru', 'ist1_mil_pan')
+dönerken ortaya çıkan çarpışmalar: 0

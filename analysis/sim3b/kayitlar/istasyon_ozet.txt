@@ -1,0 +1,3 @@
+ist1_pan: kütle (alt gövdelerle) 698 g
+ist1_tilt: kütle (alt gövdelerle) 151 g
+istasyon toplam: 6.04 kg
