@@ -1,0 +1,4 @@
+25 Aralik 2026, 0,25 m baz bekleme testi (arka plandan, 17:03 -> 17:10, 7 dk): L (+0.81, +0.74), R (+0.72, +1.40) px.
+Yazili sinir (kamera basina <= 1 px) az ASILDI: 1.10 ve 1.57 px. Karar: devam; iki kamera birlikte kaydi,
+aralarindaki yatay fark -0.09 px (5 m'de ~0.6 cm), dikey 0.66 px.
+Sol kamera 1 m bazdaki yerinde kaldi; iki mercegin ortasi eskisinden ~37,5 cm solda. x degerleri buna gore +0,375 m kayar.

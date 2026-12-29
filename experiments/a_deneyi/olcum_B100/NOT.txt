@@ -1,0 +1,18 @@
+25 Aralik 2026, B = 1 m. Kalibrasyon 14:56, olcum 14:59 - 15:54. Kameralar 0 (L) 1 (R), pozlama -5.
+Fark = kamera - (lazer + 33,5 mm). Kontrol sinirlari 1,5 / 3 / 5 m: 10 / 15 / 27 mm.
+
+ILK OLCUMLER (mm): P1 -8.7, P2 +6.0, P3 -1.1, P4 0.0, P5 +18.7 (sinir disi), P6 -1.2, P9 +17.4, P11 +22.5,
+  P12 -27.6 (sinir disi; lazer tekrar 2'ye ait, tekrar 1'in lazeri kullanilamadi).
+KONTROL TEKRARLARI (kontrol_lazer_B100.csv, ilk degerin yerine GECMEZ): P5 +18.7, P4 +3.3, P12 -8.8, P9 +26.0, P3 (son) +8.2.
+  Yalniz kotu cikanlar degil, iyi cikan P4 ve sinir icindeki P9 da tekrarlandi.
+P1 TEKRARI (p1_lazer.csv): 10 yerine 4 (ekip karari; P1 iki kameranin gorus sinirinda). Farklar -8.7 +7.0 +5.6 +6.5; std hepsi 7.5 mm.
+  Ilk tekrar 3 okuma ortalamasi (dagilim 30 mm), digerleri tek okuma.
+LAZER: atlanan ilk okumalar da saklandi (nokta_tablosu_9.csv notlari). P6'nin ilk ucu topu iskaladi (19 cm uzun).
+P11: lazer okumasi kamera kaydindan hemen once alindi.
+KAYMA: kameralar kalibrasyondan beri birlikte ~5-6 px dikey kaydi; aralarindaki yatay fark en cok 0.52 px (kalibrasyona gore).
+  P3 bas-son 6 mm (sinir 10 mm).
+
+ACIK SORU: farklar yana gore egilimli (solda +, sagda -; egim -79 +- 22 mm / birim yan/mesafe, sonradan bakilarak bulundu).
+  - Kalibrasyon kapsami DEGIL: 7 ek cift (stereo_B100_ek) ile birlesik cozum noktalari en cok ~1 mm degistirdi.
+  - Lazerin iki mercegin ortasindan kacik durmasi DEGIL: ekip iki mercege de 50 cm olctu.
+  Neden bilinmiyor.

@@ -1,0 +1,28 @@
+baz_m,nokta,x_hedef_m,z_hedef_m,x_gercek_m,z_gercek_m,lazer_m,not
+0.25,P1,0,1.5,0.375,1.37,1.3513,okumalar 1351 1352 1351 mm
+0.25,P2,0,2,0.375,2.1,2.0665,DUZELTILDI +86 mm: lazer bu noktada onden olcuyordu (ekip bildirdi; govde boyu metreyle 86 mm olculdu; Efe notunda 82 mm). HAM okumalar 1980 1981 mm
+0.25,P3,0,3,0.375,3.055,3.1083,okumalar 3110 3109 3106 mm
+0.25,P4,-0.5,3,0.875,3,3.103,DUZELTILDI +86 mm: lazer bu noktada onden olcuyordu (ekip bildirdi; govde boyu metreyle 86 mm olculdu; Efe notunda 82 mm). HAM okumalar 3016 3017 3018 mm
+0.25,P5,0.5,3,-0.325,3,2.8485,okumalar 2848 2849 mm
+0.25,P6,0,4,0.375,4.2,4.1853,okumalar 4184 4185 4187 mm
+0.25,P9,0,5,0.375,5,5.025,DUZELTILDI +86 mm: lazer bu noktada onden olcuyordu (ekip bildirdi; govde boyu metreyle 86 mm olculdu; Efe notunda 82 mm). HAM okumalar 4938 4939 4940 mm
+0.25,P11,0.5,5,0.685,5,5.0383,BU LAZER TEKRAR 2'YE AIT (ekip: en son kayit esas; 17:26). okumalar 5037 5038 5040 mm
+0.25,P12,-1,5,1.625,5,5.064,DUZELTILDI +86 mm: lazer bu noktada onden olcuyordu (ekip bildirdi; govde boyu metreyle 86 mm olculdu; Efe notunda 82 mm). HAM okumalar 4976 4978 4980 mm
+0.50,P1,0,1.5,,,,
+0.50,P2,0,2,,,,
+0.50,P3,0,3,,,,
+0.50,P4,-0.5,3,,,,
+0.50,P5,0.5,3,,,,
+0.50,P6,0,4,,,,
+0.50,P9,0,5,,,,
+0.50,P11,0.5,5,,,,
+0.50,P12,-1,5,,,,
+1.00,P1,0,1.5,0,1.37,1.326,okumalar 1310 1340 1328 mm (dagilim 30 mm); ekip ikinci olcumde de ayni ciktigini soyledi
+1.00,P2,0,2,0,2.1,2.013,okumalar 2012 2012 2015 mm
+1.00,P3,0,3,0,3.055,3.038,okumalar 3035 3035 3044 mm; 3057 atlandi (mercek cizgisine dayanmadan once); x ve z serit metre
+1.00,P4,-0.5,3,0.5,3,3.0033,okumalar 3005 3001 3004 mm
+1.00,P5,0.5,3,-0.7,3,2.8633,okumalar 2860 2870 2860 mm
+1.00,P6,0,4,0,4.2,4.1267,"okumalar 4126 4133 4121 mm (topun ustunde oldugu gozetilerek yenilendi); ilk uc 4312 4315 4330 atlandi, topu iskaladigi dusunuluyor"
+1.00,P9,0,5,0,5,5.007,okumalar 5005 5013 5003 mm
+1.00,P11,0.5,5,0.31,5,5.0123,okumalar 5012 5016 5009 mm
+1.00,P12,-1,5,1.25,5,4.9667,BU LAZER TEKRAR 2'YE AIT (15:22; tekrar 1 kullanilmaz: lazerle eslesmiyor). okumalar 4980 4950 4970 mm; onceki gruplar 4960 4980 4900 ve 5040 5050 5070 mm

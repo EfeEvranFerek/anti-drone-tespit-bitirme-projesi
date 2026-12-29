@@ -1,0 +1,6 @@
+25 Aralik 2026, 1 m baz bekleme testi. Kayma, arka plandaki sabit noktalardan (duvar, siralar) olculdu; top bu testte oynatildi,
+bu yuzden "kalibrasyon.py kayma" ciktisi kullanilmaz.
+14:21 -> 14:31 : L (-0.58, +14.34) px, R (-0.39, +14.92) px. GECMEDI. Profil yeniden sabitlendi.
+14:34 -> 14:40 : L (+0.03, +2.00) px, R (+0.20, +2.45) px, 6.5 dk. Yazili sinir (kamera basina <= 1 px) ASILDI.
+Karar: devam. Iki kamera birlikte kaydi; aralarindaki fark yatay 0.17, dikey 0.45 px. Uzakligi belirleyen yatay fark
+5 m'de yaklasik 0.3 cm eder (B = 1 m, f = 1430 px). Guvence: bas ve son P3 karsilastirmasi.
