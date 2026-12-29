@@ -1,0 +1,64 @@
+BEY-STAR C270 ön testi · 2026-10-23 14:57
+OpenCV 5.0.0
+
+=== Pozlama testi · kamera 0 · dshow ===
+Açılış ayarları: {'fourcc': 'YUY2', 'genislik': 1280.0, 'yukseklik': 720.0, 'fps_ayar': 30.00003000003, 'oto_pozlama': -1.0, 'pozlama': -6.0, 'kazanc': 8.0, 'oto_beyaz': 1.0}
+UYARI: MJPG 1280x720 alınamadı; fps ve gecikme sonuçları deneydekinden farklı olur.
+Otomatik pozlamada: parlaklık 116.9, fps 7.1
+Otomatik pozlamayı kapatma denemeleri (yazılan, kabul, geri okunan): (0.25, True, -1.0)
+  pozlama  -1: kabul=True  okunan=  -1.00 ~ 500.00 ms  parlaklık   70.2  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.0
+  pozlama  -2: kabul=True  okunan=  -2.00 ~ 250.00 ms  parlaklık   62.5  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.0
+  pozlama  -3: kabul=True  okunan=  -3.00 ~ 125.00 ms  parlaklık   53.0  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.0
+  pozlama  -4: kabul=True  okunan=  -4.00 ~  62.50 ms  parlaklık   41.5  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.0
+  pozlama  -5: kabul=True  okunan=  -5.00 ~  31.25 ms  parlaklık   28.0  doymuş % 0.0  fps   7.6  kareler arası parlaklık oynaması % 0.2
+  pozlama  -6: kabul=True  okunan=  -6.00 ~  15.62 ms  parlaklık   11.2  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.1
+  pozlama  -7: kabul=True  okunan=  -7.00 ~   7.81 ms  parlaklık    2.5  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.2
+  pozlama  -8: kabul=True  okunan=  -8.00 ~   3.91 ms  parlaklık    0.1  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 1.8
+  pozlama  -9: kabul=True  okunan=  -9.00 ~   1.95 ms  parlaklık    0.0  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması %331.7
+  pozlama -10: kabul=True  okunan= -10.00 ~   0.98 ms  parlaklık    0.5  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması %73.3
+  pozlama -11: kabul=True  okunan= -11.00 ~   0.49 ms  parlaklık    1.0  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.0
+  pozlama -12: kabul=True  okunan= -12.00 ~   0.24 ms  parlaklık    1.0  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.0
+  pozlama -13: kabul=True  okunan= -13.00 ~   0.12 ms  parlaklık    1.0  doymuş % 0.0  fps   7.5  kareler arası parlaklık oynaması % 0.0
+SONUÇ: Elle pozlama çalışıyor. Doymamış adımlarda ardışık parlaklık oranı medyanı 1.27 (ideal 2,0).
+En kısa etkili pozlama: -7 (~7.81 ms), bu pozlamada fps 7.5.
+  Sarkaç için aday -9 (~1.95 ms): parlaklık 0.0, fps 7.5  <- çok karanlık, güçlü ışık gerekir
+  Sarkaç için aday -10 (~0.98 ms): parlaklık 0.5, fps 7.5  <- çok karanlık, güçlü ışık gerekir
+UYARI: kısa pozlamada bile fps 28'in altına düşen adımlar var: -6, -7, -8, -9, -10, -11, -12, -13
+
+=== Pozlama testi · kamera 0 · msmf ===
+Açılış ayarları: {'fourcc': '\x16', 'genislik': 1280.0, 'yukseklik': 720.0, 'fps_ayar': 30.0, 'oto_pozlama': 0.0, 'pozlama': -6.0, 'kazanc': 0.0, 'oto_beyaz': -1.0}
+UYARI: MJPG 1280x720 alınamadı; fps ve gecikme sonuçları deneydekinden farklı olur.
+Otomatik pozlamada: parlaklık 134.0, fps 30.0
+Otomatik pozlamayı kapatma denemeleri (yazılan, kabul, geri okunan): (1, True, 0.0)
+  pozlama  -1: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık  158.2  doymuş %13.7  fps  30.3  kareler arası parlaklık oynaması % 0.4
+  pozlama  -2: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık  147.2  doymuş % 2.1  fps  29.6  kareler arası parlaklık oynaması % 0.1
+  pozlama  -3: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık  133.2  doymuş % 0.0  fps  29.9  kareler arası parlaklık oynaması % 0.1
+  pozlama  -4: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık  114.5  doymuş % 0.0  fps  29.9  kareler arası parlaklık oynaması % 0.1
+  pozlama  -5: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık   90.4  doymuş % 0.0  fps  30.0  kareler arası parlaklık oynaması % 0.1
+  pozlama  -6: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık   59.6  doymuş % 0.0  fps  30.0  kareler arası parlaklık oynaması % 0.1
+  pozlama  -7: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık   33.8  doymuş % 0.0  fps  30.4  kareler arası parlaklık oynaması % 0.2
+  pozlama  -8: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık   16.6  doymuş % 0.0  fps  30.2  kareler arası parlaklık oynaması % 0.1
+  pozlama  -9: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık    6.4  doymuş % 0.0  fps  29.9  kareler arası parlaklık oynaması % 0.8
+  pozlama -10: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık    1.7  doymuş % 0.0  fps  29.9  kareler arası parlaklık oynaması % 0.6
+  pozlama -11: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık    0.3  doymuş % 0.0  fps  29.9  kareler arası parlaklık oynaması % 1.2
+  pozlama -12: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık    0.1  doymuş % 0.0  fps  30.3  kareler arası parlaklık oynaması % 4.2
+  pozlama -13: kabul=True  okunan=  -6.00 ~    nan ms  parlaklık    0.1  doymuş % 0.0  fps  29.9  kareler arası parlaklık oynaması % 4.3
+SONUÇ: Elle pozlama çalışıyor. Doymamış adımlarda ardışık parlaklık oranı medyanı 1.64 (ideal 2,0).
+En kısa etkili pozlama: -10, bu pozlamada fps 29.9.
+  Sarkaç için aday -9 (~nan ms): parlaklık 6.4, fps 29.9  <- çok karanlık, güçlü ışık gerekir
+  Sarkaç için aday -10 (~nan ms): parlaklık 1.7, fps 29.9  <- çok karanlık, güçlü ışık gerekir
+Zaman kaydı pozlaması: -7
+
+=== Zaman damgası kaydı · kameralar [0] · dshow · 60.0 s ===
+Kamera 0 ayarları: {'fourcc': 'YUY2', 'genislik': 1280.0, 'yukseklik': 720.0, 'fps_ayar': 30.00003000003, 'oto_pozlama': -1.0, 'pozlama': -7.0, 'kazanc': 8.0, 'oto_beyaz': 0.0}
+Kayıt: zaman_damgalari.csv
+
+=== Analiz · zaman_damgalari.csv ===
+Kamera 0: 451 kare, ortalama fps 7.50, periyot medyanı 128.60 ms
+  ardışık fark std 7.68 ms (min 122.8, max 148.8)
+  fit doğrusuna göre jitter (iyi kareler) std 1.28 ms  [varsayım 2.0 ms]
+  10 ms'den geç gelen ya da numarası belirsiz kare %88.5  [varsayım %1.8]
+  düşen kare (tahmini) 17 = %3.63  [varsayım %1]
+  PLL'nin attığı kare %88.5
+  CAP_PROP_POS_MSEC: anlamlı değer yok (sabit ya da sıfır).
+Grafik: jitter.png

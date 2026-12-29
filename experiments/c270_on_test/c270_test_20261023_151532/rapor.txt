@@ -1,0 +1,17 @@
+BEY-STAR C270 ön testi · 2026-10-23 15:15
+OpenCV 5.0.0
+Zaman kaydı pozlaması: -7.0
+
+=== Zaman damgası kaydı · kameralar [0] · msmf · 60.0 s ===
+Kamera 0 ayarları: {'fourcc': '\x16', 'genislik': 1280.0, 'yukseklik': 720.0, 'fps_ayar': 30.0, 'oto_pozlama': 0.0, 'pozlama': -6.0, 'kazanc': 0.0, 'oto_beyaz': -1.0}
+Kayıt: zaman_damgalari.csv
+
+=== Analiz · zaman_damgalari.csv ===
+Kamera 0: 1800 kare, ortalama fps 30.00, periyot medyanı 32.08 ms
+  ardışık fark std 4.81 ms (min 23.3, max 54.8)
+  fit doğrusuna göre jitter (iyi kareler) std 1.60 ms  [varsayım 2.0 ms]
+  10 ms'den geç gelen ya da numarası belirsiz kare %50.0  [varsayım %1.8]
+  düşen kare (tahmini) 75 = %4.00  [varsayım %1]
+  PLL'nin attığı kare %50.0
+  CAP_PROP_POS_MSEC: monoton=True, ardışık fark medyanı 33.33 ms, periyot katlarından sapma 0.00 ms (perf_counter: 4.53 ms)  <- perf_counter'dan kararlı; kayıtta bunu kullanmayı düşünün
+Grafik: jitter.png
