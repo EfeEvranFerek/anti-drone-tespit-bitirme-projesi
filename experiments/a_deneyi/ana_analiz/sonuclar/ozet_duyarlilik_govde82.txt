@@ -1,0 +1,52 @@
+A AŞAMASI ANALİZ ÖZETİ (protokol 2.2: mesafe hatası, gerçek değer lazer + 33,5 mm)
+========================================================================
+Havuz: 18 nokta (B = 0,25 m: 9, B = 1,00 m: 9);  sanal deney 20000
+UYARI: B = 1,00 m, P12: lazer tekrar 2'ye ait → havuzda kamera kaydı da tekrar 2
+UYARI: B = 0,25 m, P11: lazer tekrar 2'ye ait → havuzda kamera kaydı da tekrar 2
+UYARI: Nokta tablosunda lazeri olmayan kayıtlar havuz dışı: [[0.25, 'P22']]
+
+Kalibrasyon (yalnız kontrol; rapordaki tablo Berkay'ın):
+  B = 0,25 m: f = 1434,2 px, |T| = 251,7 mm
+  B = 1,00 m: f = 1430,4 px, |T| = 1003,8 mm
+
+σ_ref = 7,53 mm  [p1_lazer.csv, B = 1 m P1, tekrar 1, 2, 3, 4, ν = 3]
+  d = kamera − (lazer + 33,5 mm), mm: −8,7, 7,0, 5,6, 6,5
+
+KARAR (ara rapor Denk. 4.27, mesafe tanımıyla):
+  (1) RMS(n_i) = 0,915   bant [%2,5; %97,5] = [0,615; 2,386]
+  (2) |n_i| > 3 olan nokta: 0 (en fazla 1)
+  SONUÇ: GEÇTİ
+  Doğru modelde 'kaldı' olasılığı: %10,4;  test gücü (1,5×): %16,0 (ara rapor/protokol: %75–90)
+Baz başına RMS(n_i): B = 0,25 m: 0,351, B = 1,00 m: 1,245
+σ_R ≥ 3·σ_ref alt kümesi: 4 nokta, RMS(n_i) = 0,389
+
+σ_d (en çok olabilirlik) = 0,476 px (varsayım 0,707 px);  %95 GA [0,091; 1,414] px
+  C270 ile makullük kontrolü; kalibrasyon sistematiği varsa σ_d'ye karışır (aşağıdaki teşhise bak).
+
+Sabit sapma (ağırlıklı, çıkarıldı): B = 0,25 m: 14,5 ± 5,6 mm, B = 1,00 m: 2,3 ± 3,2 mm
+
+KALİBRASYON TEŞHİSİ (ana ölçüt değil; çıkarılmadı). Ölçek hatası (f, baz, kare boyu) e ∝ R;
+disparite ofseti e ∝ R² (∂R/∂u_R). Anlamlı: |değer| > 2·se.
+  B = 0,25 m: ölçek 0,41 ± 0,59 % (anlamlı değil, χ²/ν = 0,09);  c = 0,238 ± 0,379 px (anlamlı değil, χ²/ν = 0,10);  aynı işaretli nokta oranı 0,67
+  B = 1,00 m: ölçek 0,17 ± 0,28 % (anlamlı değil, χ²/ν = 1,94);  c = 0,229 ± 0,611 px (anlamlı değil, χ²/ν = 1,97);  aynı işaretli nokta oranı 0,56
+  Baz başına disparite ofseti çıkarılırsa: RMS(n_i) = 0,898 (kendi bandı [0,559; 2,092]), |n_i| > 3: 0
+  Baz başına ölçek çıkarılırsa: RMS(n_i) = 0,888 (kendi bandı [0,559; 2,181]), |n_i| > 3: 0
+  Baz başına yana bağlı eğilim çıkarılırsa: RMS(n_i) = 0,769 (kendi bandı [0,559; 2,141]), |n_i| > 3: 0
+  Baz ölçekleme 3–5 m (σ_ref karesel çıkarılmış): B=0,25/B=1 = 0,84 (model 4,07)
+
+KONTROLLER:
+  P3 baş–son mesafe farkı B = 0,25 m: 2,60 mm (eşik 2·σ_R = 37,91 mm) kararlı
+  P3 baş–son mesafe farkı B = 1,00 m: 6,02 mm (eşik 2·σ_R = 9,11 mm) kararlı
+  Kontrol tekrarı B = 0,25 m P6 (tekrar 2): ilk 34,5 mm, tekrar 20,8 mm, fark −13,7 mm (model σ_R 34,4 mm)
+  Kontrol tekrarı B = 0,25 m P11 (tekrar 3): ilk 35,4 mm, tekrar 23,6 mm, fark −11,8 mm (model σ_R 50,7 mm)
+  Kontrol tekrarı B = 0,25 m P3 (tekrar 2): ilk 21,9 mm, tekrar 32,8 mm, fark 10,9 mm (model σ_R 19,0 mm)
+  Kontrol tekrarı B = 1,00 m P5 (tekrar 2): ilk 18,7 mm, tekrar 18,7 mm, fark −0,0 mm (model σ_R 4,0 mm)
+  Kontrol tekrarı B = 1,00 m P4 (tekrar 2): ilk −0,0 mm, tekrar 3,3 mm, fark 3,3 mm (model σ_R 4,3 mm)
+  Kontrol tekrarı B = 1,00 m P12 (tekrar 3): ilk −27,6 mm, tekrar −8,8 mm, fark 18,9 mm (model σ_R 11,7 mm)
+  Kontrol tekrarı B = 1,00 m P9 (tekrar 2): ilk 17,4 mm, tekrar 26,0 mm, fark 8,7 mm (model σ_R 12,5 mm)
+  Kontrol tekrarı B = 1,00 m P3 (tekrar 2): ilk −1,1 mm, tekrar 8,2 mm, fark 9,3 mm (model σ_R 4,6 mm)
+  Kontrol tekrarlarından σ_ref ≈ RMS(fark)/√2 = 8,6 mm (B = 0,25 m, 3 çift; tespit hatası yerleştirmeler arası tam sabit değilse üst sınır)
+  Kontrol tekrarlarından σ_ref ≈ RMS(fark)/√2 = 7,3 mm (B = 1,00 m, 5 çift; tespit hatası yerleştirmeler arası tam sabit değilse üst sınır)
+  Yana bağlı eğilim B = 0,25 m: e = a + b·(x/R), b = −24,4 ± 71,0 mm (anlamlı değil)
+  Yana bağlı eğilim B = 1,00 m: e = a + b·(x/R), b = −61,2 ± 29,6 mm (sınırda anlamlı, 2–3 se)
+  Jacobian (x ≈ 0): Z²·σ_d/(f·B)'den en büyük sapma %2,77 (TAMAM)
