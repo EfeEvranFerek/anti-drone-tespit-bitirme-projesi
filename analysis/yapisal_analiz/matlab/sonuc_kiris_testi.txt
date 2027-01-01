@@ -1,0 +1,39 @@
+﻿Kiris 200x10x15 mm, E=2.46 GPa nu=0.35 ro=1300
+kutle toplam 39.00 g
+serbestlik 8400, faktor nnz 1 M, sure 0 s
+KALINTI maks 4.1e-09
+mod 1:   55.80 Hz  etkin kutle X/Y/Z = 61.1  0.0  0.0 %  en cok: Kiris2, Kiris1
+mod 2:   83.38 Hz  etkin kutle X/Y/Z =  0.0 61.2  0.0 %  en cok: Kiris2, Kiris1
+mod 3:  345.64 Hz  etkin kutle X/Y/Z = 18.9  0.0  0.0 %  en cok: Kiris2, Kiris1
+mod 4:  509.13 Hz  etkin kutle X/Y/Z =  0.0 19.1  0.0 %  en cok: Kiris2, Kiris1
+mod 5:  902.91 Hz  etkin kutle X/Y/Z =  0.0  0.0  0.0 %  en cok: Kiris2, Kiris1
+mod 6:  950.69 Hz  etkin kutle X/Y/Z =  6.6  0.0  0.0 %  en cok: Kiris2, Kiris1
+mod 7: 1371.91 Hz  etkin kutle X/Y/Z =  0.0  6.6  0.0 %  en cok: Kiris2, Kiris1
+mod 8: 1724.77 Hz  etkin kutle X/Y/Z =  0.0  0.0 80.8 %  en cok: Kiris2, Kiris1
+toplam sure 1 s
+--- ag 40x2x3
+x egilme  1: cozucu     55.80 | Euler     55.55 (+0.45%) | Timoshenko     55.44 (+0.65%)
+y egilme  1: cozucu     83.38 | Euler     83.33 (+0.06%) | Timoshenko     82.96 (+0.51%)
+x egilme  2: cozucu    345.64 | Euler    348.15 (-0.72%) | Timoshenko    343.36 (+0.67%)
+y egilme  2: cozucu    509.13 | Euler    522.23 (-2.51%) | Timoshenko    506.47 (+0.53%)
+burulma   1: cozucu    902.91 | analitik    889.40 (+1.52%)
+eksenel   1: cozucu   1724.77 | analitik   1719.51 (+0.31%)
+kutle toplam 39.00 g
+serbestlik 56160, faktor nnz 20 M, sure 3 s
+KALINTI maks 1.8e-08
+mod 1:   55.72 Hz  etkin kutle X/Y/Z = 61.2  0.0  0.0 %  en cok: Kiris2, Kiris1
+mod 2:   83.29 Hz  etkin kutle X/Y/Z =  0.0 61.2  0.0 %  en cok: Kiris2, Kiris1
+mod 3:  345.09 Hz  etkin kutle X/Y/Z = 18.9  0.0  0.0 %  en cok: Kiris2, Kiris1
+mod 4:  508.54 Hz  etkin kutle X/Y/Z =  0.0 19.1  0.0 %  en cok: Kiris2, Kiris1
+mod 5:  894.45 Hz  etkin kutle X/Y/Z =  0.0  0.0  0.0 %  en cok: Kiris2, Kiris1
+mod 6:  948.91 Hz  etkin kutle X/Y/Z =  6.6  0.0  0.0 %  en cok: Kiris2, Kiris1
+mod 7: 1370.17 Hz  etkin kutle X/Y/Z =  0.0  6.7  0.0 %  en cok: Kiris2, Kiris1
+mod 8: 1724.15 Hz  etkin kutle X/Y/Z =  0.0  0.0 80.8 %  en cok: Kiris2, Kiris1
+toplam sure 5 s
+--- ag 80x4x6
+x egilme  1: cozucu     55.72 | Euler     55.55 (+0.30%) | Timoshenko     55.44 (+0.50%)
+y egilme  1: cozucu     83.29 | Euler     83.33 (-0.05%) | Timoshenko     82.96 (+0.40%)
+x egilme  2: cozucu    345.09 | Euler    348.15 (-0.88%) | Timoshenko    343.36 (+0.51%)
+y egilme  2: cozucu    508.54 | Euler    522.23 (-2.62%) | Timoshenko    506.47 (+0.41%)
+burulma   1: cozucu    894.45 | analitik    889.40 (+0.57%)
+eksenel   1: cozucu   1724.15 | analitik   1719.51 (+0.27%)

@@ -1,0 +1,14 @@
+﻿kutle toplam 1244.70 g
+serbestlik 447666, faktor nnz 197 M, sure 30 s
+KALINTI maks 3.3e-07
+mod 1:   41.23 Hz  etkin kutle X/Y/Z = 35.6  0.2  0.0 %  en cok: Tilt_Enkoder_Braketi-1, Tilt_Kasnak_60T-1
+mod 2:   43.73 Hz  etkin kutle X/Y/Z =  0.3 28.7  0.0 %  en cok: Tilt_Kasnak_60T-1, Tilt_Mili_Sag-1
+mod 3:   85.63 Hz  etkin kutle X/Y/Z =  1.5  6.7  0.3 %  en cok: Tilt_Enkoder_Braketi-1, Tilt_Burc-1
+mod 4:   88.80 Hz  etkin kutle X/Y/Z =  9.7  0.3  1.1 %  en cok: Tilt_Motoru_17HS3401-1, Tilt_Catali-1
+toplam sure 70 s
+mod 1: 41.23 Hz, 2W/w^2=1.0000 (1 olmali)
+    Taban_Govde-1                 22.9 %
+    Tilt_Catali-1                 20.3 %
+    Pan_Tablasi-1                 19.1 %
+    Sol_Catal_Kolu-1              17.4 %
+    Kamera_Besigi-1               10.7 %
