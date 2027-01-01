@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "AntiDrone")(type "KiCad")(uri "${KIPRJMOD}/AntiDrone.kicad_sym")(options "")(descr "Sekil 4.6 sembolleri"))
+)

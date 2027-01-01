@@ -1,0 +1,18 @@
+{
+ "meta": {
+  "filename": "Sekil_4_6.kicad_pro",
+  "version": 1
+ },
+ "schematic": {
+  "drawing": {
+   "default_text_size": 67.0
+  },
+  "page_layout_descr_file": "bos.kicad_wks"
+ },
+ "sheets": [
+  [
+   "4d8929b1-99f2-45e3-b9d7-16fce4075275",
+   ""
+  ]
+ ]
+}
