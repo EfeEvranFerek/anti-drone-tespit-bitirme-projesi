@@ -11,5 +11,5 @@
 | `kutle_ve_atalet.pdf` | Parça parça kütle ve atalet tablosu |
 
 - SolidWorks 2023 ya da daha yenisi gerekir. `solidworks/` içindeki dosyalar aynı klasörde kalmalıdır.
-- STL'ler montajdaki konumundadır; dilimleyicide baskı yönüne çevrilmelidir.
+- STL'lerin yönü montajdakiyle aynıdır, konumları sıfır noktasına kaydırılmıştır; dilimleyicide baskı yönüne çevrilmelidir. Parçaları bir arada görmek için STEP dosyası kullanılmalıdır.
 - Montaj kütlesi 1244,3 g (vidasız). Satın alınan parçaların kütleleri kabuldür, tartılınca güncellenecektir.
