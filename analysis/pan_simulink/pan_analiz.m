@@ -1,23 +1,28 @@
-function S = pan_analiz()
-% PAN_ANALIZ  Ara rapor Bolum 4.6 icin tum kosulari calistirir, sekilleri
-% 'sekiller/' klasorune yazar ve ozet tabloyu ekrana basar.
+function S = pan_analiz(JLyeni, klasor)
+% PAN_ANALIZ  Final raporu Bolum 5.3 icin tum kosulari calistirir, sekilleri
+% 'klasor' altina yazar ve ozet tabloyu ekrana basar.
+%   S = pan_analiz                 yeni yerlesim J_L = 2,98e-4 kg*m^2 (CAD, 1 Oca 2027)
+%   S = pan_analiz(3.0e-4,'eski')  ara rapordaki degerle tekrar uretim denetimi
 %   Piksel olcegi pan_parametreler.m'deki P.piksel_deg'den alinir
 %   (8 mm mercek: 0,0215 derece/piksel). Kamera gurultusu de bu olcekte.
 %   Sure: ~60 kosu, makineye gore 5-10 dakika.
 
+if nargin < 1, JLyeni = 2.98e-4; end
+if nargin < 2, klasor = 'sekiller'; end
 mdl = 'pan_ekseni';
 if ~bdIsLoaded(mdl)
     if exist([mdl '.slx'],'file'), load_system(mdl); else, pan_model_olustur(); end
 end
-if ~exist('sekiller','dir'), mkdir('sekiller'); end
+if ~exist(klasor,'dir'), mkdir(klasor); end
+kaydet('', klasor);                     % sekil klasorunu ayarla
 d2r = pi/180;
 P0  = pan_parametreler();
 px  = P0.piksel_deg;                   % derece / piksel
 yari_gor = 640*px;                     % yatay yari gorus alani [derece]
 fprintf('Piksel olcegi: %.4f °/px, yari gorus alani %.1f°, kamera gurultusu %.1f px = %.4f°\n', ...
     px, yari_gor, P0.cam_px, P0.cam_px*px);
-JLs  = [2.2e-3, 3.0e-4];
-JLad = {'Ön tasarım J_L=2,2e-3','Yeni yerleşim J_L=3e-4'};
+JLs  = [2.2e-3, JLyeni];
+JLad = {'Ön tasarım, J_L = 2,20·10^{-3}', ['Yeni yerleşim, J_L = ' strrep(sprintf('%.2f',JLyeni*1e4),'.',',') '·10^{-4}']};
 
 SPEC  = struct('alpha',0.4);                                  % ilk tanim
 ONERI = struct('alpha',0.4,'interp',1,'tau_pred',0.038+0.0022, ...
@@ -34,7 +39,7 @@ for i = 1:2
         JLad{i}, fm(1), fm(2), P.JL/(P.Jm*P.N^2));
 end
 grid on; xlabel('Frekans [Hz]'); ylabel('|\theta_L/\theta_{komut}| [dB]');
-legend(JLad,'Location','southwest'); title('Pan ekseni: komut → yük açısı (doğrusal)');
+legend(JLad,'Location','southwest');
 kaydet('sekil_rezonans');
 
 % ---------- 2) Rampa: ilk tanim vs oneri ----------
@@ -50,7 +55,7 @@ for i = 1:2
     end
 end
 grid on; ylim([-2 8]); xlabel('t [s]'); ylabel('takip hatası \psi_{hedef}-\theta_L [°]');
-legend(S.rampa_ad,'Location','northeast'); title('72 °/s rampa girişi');
+legend(S.rampa_ad,'Location','northeast');
 kaydet('sekil_rampa_karsilastirma');
 
 % Rampa yaniti (oneri), alt grafik piksel
@@ -62,10 +67,10 @@ for i = 1:2
     subplot(2,1,2); plot(r.t, (r.tgt - r.thL)/d2r/px); hold on;
 end
 subplot(2,1,1); plot(r.t, r.tgt/d2r,'k--'); grid on; ylabel('açı [°]');
-legend([JLad, {'hedef'}],'Location','northwest'); title('Pan ekseninin 72 °/s rampa girişine yanıtı');
+legend([JLad, {'hedef'}],'Location','northwest');
 subplot(2,1,2); grid on; ylim([-10 10]); xlabel('t [s]');
-ylabel(sprintf('hata [piksel, %.4f °/px]', px));
-text(1.0, 8.5, sprintf('başlangıç tepesi ≈%.0f px (%.1f°), ölçek dışı', S.rampa(4).tepe/px, S.rampa(4).tepe));
+ylabel('hata [piksel]');
+text(1.0, 8.2, strrep(sprintf('başlangıç tepesi ≈%.0f piksel (%.1f°), ölçek dışı', S.rampa(4).tepe/px, S.rampa(4).tepe),'.',','),'FontName','Times New Roman','FontSize',10);
 kaydet('sekil_4_8_rampa');
 
 % ---------- 3) Basamak 5 derece: kapi acik/kapali ----------
@@ -80,8 +85,7 @@ for i = 1:2
     end
 end
 plot(r.t, r.tgt/d2r, 'k--'); lg{end+1} = 'hedef';
-grid on; xlabel('t [s]'); ylabel('\theta_L [°]'); legend(lg,'Location','southeast');
-title('5° basamak girişi'); kaydet('sekil_basamak');
+grid on; xlabel('t [s]'); ylabel('\theta_L [°]'); legend(lg,'Location','northeast'); kaydet('sekil_basamak');
 
 % ---------- 4) alfa taramasi ----------
 alfalar = [0.2 0.25 0.3 0.4 0.5 0.6];  tohum = 1:2;
@@ -98,13 +102,12 @@ for i = 1:2
 end
 figure('Name','alfa');
 yyaxis left;  plot(alfalar, S.alfa_rms(1,:)/px,'-o', alfalar, S.alfa_rms(2,:)/px,'-^');
-ylabel(sprintf('kalıcı RMS hata [piksel, %.4f °/px]', px));
+ylabel('kalıcı RMS hata [piksel]');
 yyaxis right; plot(alfalar, S.alfa_tepe(1,:),'--o', alfalar, S.alfa_tepe(2,:),'--^');
 ylabel('başlangıç tepe hatası [°]');
 grid on; xlabel('\alpha');
-xline(0.4,':','seçilen','LabelOrientation','horizontal','LabelVerticalAlignment','bottom');
-legend('RMS, ön tasarım','RMS, yeni yerleşim','tepe, ön tasarım','tepe, yeni yerleşim','Location','northeast');
-title('\alpha taraması (\beta = \alpha^2/(2-\alpha))'); kaydet('sekil_alfa_tarama');
+xline(0.4,':','seçilen','LabelOrientation','horizontal','LabelVerticalAlignment','top','FontName','Times New Roman','FontSize',10);
+legend('RMS, ön tasarım','RMS, yeni yerleşim','tepe, ön tasarım','tepe, yeni yerleşim','Location','northeast'); kaydet('sekil_alfa_tarama');
 fprintf('\nalfa   beta     RMS[px] (ön / yeni)    RMS[°] (ön / yeni)    tepe[°] (ön / yeni)\n');
 for a = 1:numel(alfalar)
     fprintf('%.2f  %.4f   %5.2f / %5.2f          %.3f / %.3f          %.2f / %.2f\n', ...
@@ -121,7 +124,6 @@ for i = 1:2
 end
 yline([-0.5 0.5],'k:'); grid on; xlabel('t [s]'); ylabel('yük açısı [elektriksel tur]');
 legend(JLad,'Location','northwest');
-title('Enkoder hızlı döngüde (\tau_c = 20 ms, süzgeçsiz): |yük açısı| > 0,5 tur → adım kaçırma');
 kaydet('sekil_hizli_dongu_adim_kacirma');
 
 % ---------- 6) k_theta duyarliligi ----------
@@ -189,7 +191,9 @@ s = a;  fn = fieldnames(b);
 for i = 1:numel(fn), s.(fn{i}) = b.(fn{i}); end
 end
 
-function kaydet(ad)
-f = fullfile('sekiller', [ad '.png']);
-try, exportgraphics(gcf, f, 'Resolution', 200); catch, saveas(gcf, f); end
+function kaydet(ad, yeni)
+persistent kl
+if nargin > 1, kl = yeni; return; end
+sekil_bicimle(gcf);
+exportgraphics(gcf, fullfile(kl, [ad '.png']), 'Resolution', 300);
 end

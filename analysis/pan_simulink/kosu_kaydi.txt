@@ -1,0 +1,107 @@
+Baslangic 01-Jan-2027 20:23:28, MATLAB 26.1.0.3203278 (R2026a)
+
+===== A) Tekrar uretim denetimi: J_L = 3,0e-4 (ara rapor degeri) =====
+Piksel olcegi: 0.0215 °/px, yari gorus alani 13.8°, kamera gurultusu 0.5 px = 0.0107°
+Ön tasarım, J_L = 2,20·10^{-3}: modlar 23.1 Hz ve 392.7 Hz, atalet orani J_L/(J_m N^2) = 71.9
+Yeni yerleşim, J_L = 3,00·10^{-4}: modlar 61.8 Hz ve 396.7 Hz, atalet orani J_L/(J_m N^2) = 9.8
+Rampa  Ön tasarım, J_L = 2,20·10^{-3} ilk tanım  RMS 0.866° (40.3 px)  ort 0.865° (40.2 px)  tepe 6.77° (315 px)
+Rampa  Ön tasarım, J_L = 2,20·10^{-3} öneri      RMS 0.067° (3.1 px)  ort -0.063° (-2.9 px)  tepe 6.67° (310 px)
+Rampa  Yeni yerleşim, J_L = 3,00·10^{-4} ilk tanım  RMS 0.869° (40.5 px)  ort 0.869° (40.4 px)  tepe 6.71° (312 px)
+Rampa  Yeni yerleşim, J_L = 3,00·10^{-4} öneri      RMS 0.062° (2.9 px)  ort -0.059° (-2.7 px)  tepe 6.60° (307 px)
+Basamak Ön tasarım, J_L = 2,20·10^{-3} kapı yok  asim 9.44°
+Basamak Ön tasarım, J_L = 2,20·10^{-3} kapı 2°   asim 0.51°
+Basamak Yeni yerleşim, J_L = 3,00·10^{-4} kapı yok  asim 9.33°
+Basamak Yeni yerleşim, J_L = 3,00·10^{-4} kapı 2°   asim 0.45°
+
+alfa   beta     RMS[px] (ön / yeni)    RMS[°] (ön / yeni)    tepe[°] (ön / yeni)
+0.20  0.0222    5.62 /  5.39          0.121 / 0.116          8.45 / 8.37
+0.25  0.0357    2.94 /  3.11          0.063 / 0.067          7.93 / 7.84
+0.30  0.0529    2.98 /  2.85          0.064 / 0.061          7.26 / 7.23
+0.40  0.1000    3.05 /  2.84          0.065 / 0.061          6.66 / 6.60
+0.50  0.1667    3.24 /  3.05          0.070 / 0.065          6.58 / 6.51
+0.60  0.2571    3.76 /  3.20          0.081 / 0.069          6.59 / 6.51
+
+k_theta   mod(ön/yeni) Hz    RMS° (ön/yeni)    RMS px (ön/yeni)    hızlı döngü tur (ön/yeni)
+    22     14.4 /  39.0      0.066 / 0.067       3.1 /  3.1           40.3 /   2.3
+    44     18.7 /  50.5      0.065 / 0.069       3.0 /  3.2           15.1 /   4.3
+    89     23.1 /  61.8      0.067 / 0.062       3.1 /  2.9           16.3 /   1.5
+   178     26.8 /  71.2      0.069 / 0.066       3.2 /  3.1           59.7 /  18.4
+   356     29.5 /  77.7      0.071 / 0.067       3.3 /  3.1           84.2 /  38.3
+
+===== B) Yeni deger: J_L = 2,98e-4 =====
+Piksel olcegi: 0.0215 °/px, yari gorus alani 13.8°, kamera gurultusu 0.5 px = 0.0107°
+Ön tasarım, J_L = 2,20·10^{-3}: modlar 23.1 Hz ve 392.7 Hz, atalet orani J_L/(J_m N^2) = 71.9
+Yeni yerleşim, J_L = 2,98·10^{-4}: modlar 62.0 Hz ve 396.8 Hz, atalet orani J_L/(J_m N^2) = 9.7
+Rampa  Ön tasarım, J_L = 2,20·10^{-3} ilk tanım  RMS 0.866° (40.3 px)  ort 0.865° (40.2 px)  tepe 6.77° (315 px)
+Rampa  Ön tasarım, J_L = 2,20·10^{-3} öneri      RMS 0.067° (3.1 px)  ort -0.063° (-2.9 px)  tepe 6.67° (310 px)
+Rampa  Yeni yerleşim, J_L = 2,98·10^{-4} ilk tanım  RMS 0.869° (40.4 px)  ort 0.869° (40.4 px)  tepe 6.71° (312 px)
+Rampa  Yeni yerleşim, J_L = 2,98·10^{-4} öneri      RMS 0.070° (3.3 px)  ort -0.067° (-3.1 px)  tepe 6.60° (307 px)
+Basamak Ön tasarım, J_L = 2,20·10^{-3} kapı yok  asim 9.44°
+Basamak Ön tasarım, J_L = 2,20·10^{-3} kapı 2°   asim 0.51°
+Basamak Yeni yerleşim, J_L = 2,98·10^{-4} kapı yok  asim 9.33°
+Basamak Yeni yerleşim, J_L = 2,98·10^{-4} kapı 2°   asim 0.45°
+
+alfa   beta     RMS[px] (ön / yeni)    RMS[°] (ön / yeni)    tepe[°] (ön / yeni)
+0.20  0.0222    5.62 /  5.44          0.121 / 0.117          8.45 / 8.37
+0.25  0.0357    2.94 /  3.10          0.063 / 0.067          7.93 / 7.84
+0.30  0.0529    2.98 /  2.89          0.064 / 0.062          7.26 / 7.23
+0.40  0.1000    3.05 /  3.01          0.065 / 0.065          6.66 / 6.60
+0.50  0.1667    3.24 /  3.14          0.070 / 0.067          6.58 / 6.51
+0.60  0.2571    3.76 /  3.08          0.081 / 0.066          6.59 / 6.51
+
+k_theta   mod(ön/yeni) Hz    RMS° (ön/yeni)    RMS px (ön/yeni)    hızlı döngü tur (ön/yeni)
+    22     14.4 /  39.1      0.066 / 0.065       3.1 /  3.0           40.3 /   6.3
+    44     18.7 /  50.6      0.065 / 0.071       3.0 /  3.3           15.1 /   4.3
+    89     23.1 /  62.0      0.067 / 0.070       3.1 /  3.3           16.3 /   1.4
+   178     26.8 /  71.4      0.069 / 0.065       3.2 /  3.0           59.7 /  11.3
+   356     29.5 /  77.9      0.071 / 0.067       3.3 /  3.1           84.2 /  29.3
+
+===== C) Hizlanma suresi =====
+
+--- Hiz referansi 0->150 derece/s, yalniz profil ureteci ---
+mevcut sinirlar        amax  34.9 rad/s2  jmax    873 rad/s3  Kp 15.0 Kv 60.0  t(%90) 0.089 s  t(%100) 0.100 s  hiz asimi 7.2 derece/s
+T=0,1 sabit kazanc     amax  52.4 rad/s2  jmax   1047 rad/s3  Kp 15.0 Kv 60.0  t(%90) 0.072 s  t(%100) 0.078 s  hiz asimi 25.5 derece/s
+T=0,2 sabit kazanc     amax  26.2 rad/s2  jmax    262 rad/s3  Kp 15.0 Kv 60.0  t(%90) 0.140 s  t(%100) 0.151 s  hiz asimi 49.5 derece/s
+T=0,1 uyarli kazanc    amax  52.4 rad/s2  jmax   1047 rad/s3  Kp 15.0 Kv 30.0  t(%90) 0.103 s  t(%100) 0.178 s  hiz asimi -0.0 derece/s
+T=0,2 uyarli kazanc    amax  26.2 rad/s2  jmax    262 rad/s3  Kp  7.0 Kv 20.0  t(%90) 0.155 s  t(%100) 0.186 s  hiz asimi -0.0 derece/s
+
+--- Kilitlenme (10 tohum: ort [en kucuk en buyuk]) ---
+merkezden 72    mevcut sinirlar        0,5: 0.295 [0.289 0.333]  0,25: 0.316  1,0: 0.267  tepe 6.61 derece  RMS 3.04 px [2.73 3.27]  kadraj disi %0.0  yuk acisi 0.019 tur
+merkezden 72    T=0,1 sabit kazanc     0,5: 0.296 [0.291 0.334]  0,25: 0.317  1,0: 0.268  tepe 6.56 derece  RMS 3.07 px [2.85 3.22]  kadraj disi %0.0  yuk acisi 0.016 tur
+merkezden 72    T=0,2 sabit kazanc     0,5: NaN [NaN NaN]  0,25: NaN  1,0: NaN  tepe 38.85 derece  RMS 786.35 px [710.01 845.86]  kadraj disi %40.7  yuk acisi 0.020 tur
+merkezden 72    T=0,1 uyarli kazanc    0,5: 0.292 [0.283 0.327]  0,25: 0.458  1,0: 0.274  tepe 7.12 derece  RMS 3.06 px [2.71 3.43]  kadraj disi %0.0  yuk acisi 0.018 tur
+merkezden 72    T=0,2 uyarli kazanc    0,5: 0.463 [0.458 0.494]  0,25: 0.492  1,0: 0.422  tepe 8.84 derece  RMS 3.00 px [2.74 3.22]  kadraj disi %0.0  yuk acisi 0.017 tur
+kenardan giris  mevcut sinirlar        0,5: 0.509 [0.468 0.522]  0,25: 0.614  1,0: 0.457  tepe 12.93 derece  RMS 3.11 px [2.95 3.39]  kadraj disi %0.0  yuk acisi 0.018 tur
+kenardan giris  T=0,1 sabit kazanc     0,5: 0.473 [0.468 0.479]  0,25: 0.496  1,0: 0.441  tepe 17.80 derece  RMS 3.09 px [2.93 3.20]  kadraj disi %3.7  yuk acisi 0.018 tur
+kenardan giris  T=0,2 sabit kazanc     0,5: NaN [NaN NaN]  0,25: NaN  1,0: NaN  tepe 38.86 derece  RMS 913.16 px [694.34 984.67]  kadraj disi %47.2  yuk acisi 0.020 tur
+kenardan giris  T=0,1 uyarli kazanc    0,5: 0.322 [0.319 0.330]  0,25: 0.432  1,0: 0.311  tepe 12.93 derece  RMS 3.16 px [3.03 3.42]  kadraj disi %0.0  yuk acisi 0.019 tur
+kenardan giris  T=0,2 uyarli kazanc    0,5: 0.442 [0.428 0.484]  0,25: 0.669  1,0: 0.418  tepe 12.92 derece  RMS 3.01 px [2.71 3.27]  kadraj disi %0.0  yuk acisi 0.017 tur
+
+--- Hizli hedef: yenilik kapisinin siniri (kapi/Ts = 2*60 = 120 derece/s) ---
+hedef  72 derece/s  kapi   2  kilit 0.292 s  tepe 6.6 derece  kalici RMS 3.3 px
+hedef  72 derece/s  kapi   4  kilit 0.292 s  tepe 6.6 derece  kalici RMS 3.3 px
+hedef  72 derece/s  kapi Inf  kilit 0.292 s  tepe 6.6 derece  kalici RMS 3.3 px
+hedef 100 derece/s  kapi   2  kilit 0.402 s  tepe 9.8 derece  kalici RMS 4.4 px
+hedef 100 derece/s  kapi   4  kilit 0.246 s  tepe 9.8 derece  kalici RMS 4.4 px
+hedef 100 derece/s  kapi Inf  kilit 0.246 s  tepe 9.8 derece  kalici RMS 4.4 px
+hedef 115 derece/s  kapi   2  kilit 0.432 s  tepe 11.7 derece  kalici RMS 4.8 px
+hedef 115 derece/s  kapi   4  kilit 0.332 s  tepe 11.7 derece  kalici RMS 4.5 px
+hedef 115 derece/s  kapi Inf  kilit 0.332 s  tepe 11.7 derece  kalici RMS 4.5 px
+hedef 125 derece/s  kapi   2  kilit 0.607 s  tepe 13.9 derece  kalici RMS 5.3 px
+hedef 125 derece/s  kapi   4  kilit 0.363 s  tepe 13.0 derece  kalici RMS 5.3 px
+hedef 125 derece/s  kapi Inf  kilit 0.363 s  tepe 13.0 derece  kalici RMS 5.3 px
+hedef 150 derece/s  kapi   2  kilit NaN s  tepe 17.4 derece  kalici RMS 804.2 px
+hedef 150 derece/s  kapi   4  kilit 0.506 s  tepe 16.6 derece  kalici RMS 6.4 px
+hedef 150 derece/s  kapi Inf  kilit 0.508 s  tepe 16.6 derece  kalici RMS 6.3 px
+
+===== D) Gurultu sacilmasi =====
+(a) J_L 2.20e-03: RMS 3.155 ± 0.169 px [2.93 3.54]   ort -2.930 ± 0.160 px   tepe 6.66 ± 0.02 derece
+(a) J_L 3.00e-04: RMS 3.034 ± 0.142 px [2.79 3.31]   ort -2.853 ± 0.141 px   tepe 6.60 ± 0.01 derece
+(a) J_L 2.98e-04: RMS 3.091 ± 0.166 px [2.73 3.27]   ort -2.910 ± 0.163 px   tepe 6.60 ± 0.01 derece
+(a) eslestirilmis RMS farki (2,98 - 3,00): 0.057 ± 0.160 px (std), ortalamanin std hatasi 0.036 px, tohum 1: 0.383 px
+(b) J_L [1e-4]:   2.90   2.92   2.94   2.96   2.98   3.00   3.02   3.04   3.06   3.08   3.10
+(b) RMS [px]  :   3.17   3.18   3.13   3.02   3.27   2.89   2.93   2.99   3.23   3.16   2.90
+(c) J_L = 3,0003e-4, tohum 1: RMS 2.96 px
+(d) 24 bit enkoder, tohum 1: 3,00e-4 -> 3.051 px, 2,98e-4 -> 3.052 px
+
+BITTI 01-Jan-2027 20:32:06
