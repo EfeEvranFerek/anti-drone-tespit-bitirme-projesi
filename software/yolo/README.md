@@ -16,5 +16,6 @@ değişkeniyle verilir; verilmezse `veri/` kullanılır.
 | `kendi_test.py`, `canli.py` | Kendi kameramızla test |
 
 Sonuçlar: [sonuclar/](sonuclar/README.md).
+Örnek kareler: [ornek_veri/](ornek_veri/README.md).
 
 Gerekenler: `ultralytics opencv-python numpy`; `hazirla` betikleri için ayrıca `mcos-decoder openpyxl`.
