@@ -1,0 +1,78 @@
+Ağırlık: yolo11n_640_v3 (best.pt)  imgsz 640  veri yolo_v3
+
+[Doğrulama] F1 eşiği 0.33: duyarlılık 86.2 %, kesinlik 92.9 %, F1 0.894, gerçek kutu 8483
+[Doğrulama] YA eşiği 0.45: drone'suz 26 video, 4.6 dk'da ≤ 1 alarm/dk; o eşikte duyarlılık 80.6 %
+
+=== Eşik 0.33 (F1, doğrulama) ===
+[Test] IoU ≥ 0,5
+kaynak      kare    kutu  duyarlılık  kesinlik   AP50  kural sonrası
+hepsi      53341   50531       89.7 %     94.9 %  0.933         90.1 %
+anti       42682   39858       91.3 %     96.5 %  0.950         91.7 %
+svan        5290    5290       80.8 %     83.6 %  0.767         81.3 %
+mav         5369    5383       86.6 %     94.7 %  0.911         87.2 %
+(kural: son 5 karenin 3'inde tespit)
+[Test] kutu boyuna göre duyarlılık (uzun kenar, px)
+  < 16     kutu    210  duyarlılık  27.1 %
+  16–32    kutu   4974  duyarlılık  69.5 %
+  32–64    kutu  13084  duyarlılık  85.5 %
+  64–96    kutu  16526  duyarlılık  92.2 %
+  ≥ 96     kutu  15737  duyarlılık  97.9 %
+  ≥ 64     kutu  32263  duyarlılık  95.0 %
+[Yanlış alarm] drone'suz videolar
+kaynak    video    kare  süre dk   p (kare)  YP kare/dk  60 Hz /dk  kural alarm/dk
+svan_neg     77   24124     13.4   9.51e-02      171.24     342.48            8.21
+aot          10   11988     20.0   5.49e-02       32.93     197.60            3.10
+hepsi        87   36112     33.4   8.18e-02       88.46     294.38            5.15
+[DUT test] 2200 resim, 2245 kutu: duyarlılık 81.4 %, kesinlik 92.6 %, AP50 0.868
+  < 16     kutu    132  duyarlılık  67.4 %
+  16–32    kutu    778  duyarlılık  74.7 %
+  32–64    kutu    455  duyarlılık  78.7 %
+  64–96    kutu    188  duyarlılık  86.2 %
+  ≥ 96     kutu    692  duyarlılık  92.1 %
+  ≥ 64     kutu    880  duyarlılık  90.8 %
+[DUT test, eğitimle en az örtüşen alt küme] (en yakın eğitim/doğrulama resmine ortalama piksel farkı ≥ 20; tüm DUT testinin ~%65'i eğitimdeki bir resmin neredeyse aynısı)
+[DUT test] 292 resim, 294 kutu: duyarlılık 82.0 %, kesinlik 88.6 %, AP50 0.869
+  < 16     kutu      0  duyarlılık   —
+  16–32    kutu      6  duyarlılık  33.3 %
+  32–64    kutu     33  duyarlılık  81.8 %
+  64–96    kutu     33  duyarlılık  75.8 %
+  ≥ 96     kutu    222  duyarlılık  84.2 %
+  ≥ 64     kutu    255  duyarlılık  83.1 %
+
+=== Eşik 0.45 (yanlış alarm sınırlı, doğrulama) ===
+[Test] IoU ≥ 0,5
+kaynak      kare    kutu  duyarlılık  kesinlik   AP50  kural sonrası
+hepsi      53341   50531       84.1 %     96.6 %  0.933         84.3 %
+anti       42682   39858       89.1 %     97.6 %  0.950         89.2 %
+svan        5290    5290       46.7 %     84.7 %  0.767         46.8 %
+mav         5369    5383       84.3 %     96.3 %  0.911         84.8 %
+(kural: son 5 karenin 3'inde tespit)
+[Test] kutu boyuna göre duyarlılık (uzun kenar, px)
+  < 16     kutu    210  duyarlılık  17.1 %
+  16–32    kutu   4974  duyarlılık  40.0 %
+  32–64    kutu  13084  duyarlılık  77.5 %
+  64–96    kutu  16526  duyarlılık  90.7 %
+  ≥ 96     kutu  15737  duyarlılık  97.6 %
+  ≥ 64     kutu  32263  duyarlılık  94.1 %
+[Yanlış alarm] drone'suz videolar
+kaynak    video    kare  süre dk   p (kare)  YP kare/dk  60 Hz /dk  kural alarm/dk
+svan_neg     77   24124     13.4   4.22e-02       75.88     151.77            5.00
+aot          10   11988     20.0   3.09e-02       18.57     111.41            2.20
+hepsi        87   36112     33.4   3.84e-02       41.58     138.37            3.33
+[DUT test] 2200 resim, 2245 kutu: duyarlılık 78.1 %, kesinlik 96.1 %, AP50 0.868
+  < 16     kutu    132  duyarlılık  60.6 %
+  16–32    kutu    778  duyarlılık  71.0 %
+  32–64    kutu    455  duyarlılık  74.5 %
+  64–96    kutu    188  duyarlılık  83.5 %
+  ≥ 96     kutu    692  duyarlılık  90.3 %
+  ≥ 64     kutu    880  duyarlılık  88.9 %
+[DUT test, eğitimle en az örtüşen alt küme] (en yakın eğitim/doğrulama resmine ortalama piksel farkı ≥ 20; tüm DUT testinin ~%65'i eğitimdeki bir resmin neredeyse aynısı)
+[DUT test] 292 resim, 294 kutu: duyarlılık 79.3 %, kesinlik 91.7 %, AP50 0.869
+  < 16     kutu      0  duyarlılık   —
+  16–32    kutu      6  duyarlılık  33.3 %
+  32–64    kutu     33  duyarlılık  78.8 %
+  64–96    kutu     33  duyarlılık  72.7 %
+  ≥ 96     kutu    222  duyarlılık  81.5 %
+  ≥ 64     kutu    255  duyarlılık  80.4 %
+
+PG-07: duyarlılık ≥ 95 %, yanlış alarm ≤ 1/dk

@@ -15,4 +15,6 @@ değişkeniyle verilir; verilmezse `veri/` kullanılır.
 | `trt_olc.py` | TensorRT dönüşümü ve kare başına süre |
 | `kendi_test.py`, `canli.py` | Kendi kameramızla test |
 
+Sonuçlar: [sonuclar/](sonuclar/README.md).
+
 Gerekenler: `ultralytics opencv-python numpy`; `hazirla` betikleri için ayrıca `mcos-decoder openpyxl`.

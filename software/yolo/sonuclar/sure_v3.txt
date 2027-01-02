@@ -1,0 +1,20 @@
+# 22 Aralık
+model imgsz ort_ms ortanca_ms p95_ms
+PyTorch FP16 640 11.24 10.30 17.13
+TensorRT FP16 640 4.28 4.11 5.51
+PyTorch FP16 1280 11.69 11.36 14.41
+TensorRT FP16 1280 9.10 8.95 10.11
+
+# 26 Aralık, üç tur (tur, model ve giriş boyu, ms)
+0 ('pt', 640) ort 12.54 ortanca 12.29 p95 16.17
+0 ('pt', 1280) ort 14.16 ortanca 13.78 p95 18.07
+0 ('engine', 640) ort 4.66 ortanca 4.45 p95 6.48
+0 ('engine', 1280) ort 10.55 ortanca 10.38 p95 12.85
+1 ('engine', 1280) ort 10.51 ortanca 10.42 p95 12.55
+1 ('engine', 640) ort 5.17 ortanca 4.96 p95 7.02
+1 ('pt', 1280) ort 14.10 ortanca 13.09 p95 20.47
+1 ('pt', 640) ort 10.59 ortanca 9.97 p95 14.43
+2 ('pt', 640) ort 12.38 ortanca 10.23 p95 21.16
+2 ('pt', 1280) ort 14.39 ortanca 13.51 p95 20.75
+2 ('engine', 640) ort 4.33 ortanca 4.24 p95 5.31
+2 ('engine', 1280) ort 11.15 ortanca 10.99 p95 14.42
