@@ -1,0 +1,23 @@
+baz 5.00 m, odak 2667 px (1 px = 0.0215°)
+[sekiz] 2259 kare (iki istasyon da takipte)
+  tam sistem     : 3B hata RMS   9.2 mm, en çok  33.7 | derinlik ort  -0.6 RMS   8.0 | yanal RMS  4.7 mm | ışın kaçıklığı ort 5.5 mm
+  yalnız tespit  : 3B hata RMS   5.8 mm, en çok  18.2 | derinlik ort  +0.9 RMS   5.4 | yanal RMS  2.3 mm | ışın kaçıklığı ort 0.6 mm
+  yalnız enkoder : 3B hata RMS   7.5 mm, en çok  24.5 | derinlik ort  -1.5 RMS   6.3 | yanal RMS  4.2 mm | ışın kaçıklığı ort 5.4 mm
+[rastgele] 3579 kare (iki istasyon da takipte)
+  tam sistem     : 3B hata RMS   8.9 mm, en çok  55.5 | derinlik ort  -1.9 RMS   7.4 | yanal RMS  4.9 mm | ışın kaçıklığı ort 5.5 mm
+  yalnız tespit  : 3B hata RMS   5.1 mm, en çok  56.8 | derinlik ort  -0.2 RMS   4.3 | yanal RMS  2.7 mm | ışın kaçıklığı ort 1.0 mm
+  yalnız enkoder : 3B hata RMS   7.2 mm, en çok  22.8 | derinlik ort  -1.7 RMS   5.9 | yanal RMS  4.1 mm | ışın kaçıklığı ort 5.3 mm
+[uzak] 2679 kare (iki istasyon da takipte)
+  tam sistem     : 3B hata RMS  11.8 mm, en çok  53.8 | derinlik ort  -1.2 RMS  10.5 | yanal RMS  5.3 mm | ışın kaçıklığı ort 6.0 mm
+  yalnız tespit  : 3B hata RMS   7.2 mm, en çok  37.5 | derinlik ort  +0.8 RMS   6.8 | yanal RMS  2.6 mm | ışın kaçıklığı ort 0.8 mm
+  yalnız enkoder : 3B hata RMS   9.6 mm, en çok  36.4 | derinlik ort  -2.0 RMS   8.2 | yanal RMS  4.8 mm | ışın kaçıklığı ort 6.1 mm
+[izgara] 4329 kare (iki istasyon da takipte)
+  tam sistem     : 3B hata RMS  11.6 mm, en çok  47.4 | derinlik ort  -3.9 RMS  10.2 | yanal RMS  5.4 mm | ışın kaçıklığı ort 6.0 mm
+  yalnız tespit  : 3B hata RMS   5.8 mm, en çok  27.1 | derinlik ort  -1.9 RMS   5.1 | yanal RMS  2.7 mm | ışın kaçıklığı ort 0.6 mm
+  yalnız enkoder : 3B hata RMS   9.6 mm, en çok  39.4 | derinlik ort  -2.0 RMS   8.4 | yanal RMS  4.7 mm | ışın kaçıklığı ort 5.9 mm
+tespitten çıkarılan eşdeğer piksel hatası σ ≈ 1.21 px (ağırlık merkezi kayması dahil)
+Monte Carlo çalışıyor...
+enkoder σ_θ = 0.0375° → analitik (√2·Z²σ/B) 8 m'de 11.8 mm
+  Monte Carlo (yalnız AS5600) 4 m: 3B RMS 5.6 mm, derinlik RMS 4.3 mm
+  Monte Carlo (yalnız AS5600) 6 m: 3B RMS 8.8 mm, derinlik RMS 7.6 mm
+  Monte Carlo (yalnız AS5600) 8 m: 3B RMS 14.6 mm, derinlik RMS 13.5 mm

@@ -1,0 +1,8 @@
+[izgara]
+  ilk kilitlenme: ist1 0.27 s, ist2 0.28 s
+  ist1 (kilit+1 s sonrası): görülen kare %100.0 | merkezden sapma RMS 2.5 px, en çok 9 px (görüş sınırı ±640/±400) | nişan hatası RMS 0.057°
+  ist2 (kilit+1 s sonrası): görülen kare %100.0 | merkezden sapma RMS 2.4 px, en çok 9 px (görüş sınırı ±640/±400) | nişan hatası RMS 0.057°
+  enkoder hatası RMS 0.0374° (bir piksel ≈ 0.0215°)
+  motor: komut–rotor farkı en çok 16.3° elektrik (90° tork tepesi, 180° adım kaçırma) | mil torku en çok 71.7 mN·m / 258 | gerilim doyumu %0.00
+  kayış: motor/3 − eksen açısı RMS pan 0.0015°, tilt 0.0004°, en çok 0.034° (enkoder motor milinde olsaydı bu kadar hata eklenirdi) | kol boşalması %0.00
+  eksen hızı en çok pan 150°/s, tilt 114°/s

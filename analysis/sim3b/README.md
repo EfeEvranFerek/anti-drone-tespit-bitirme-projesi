@@ -49,7 +49,7 @@ konum hataları ±0,2 mm, başarı ölçütü oranı birkaç puan oynuyor.
 
 **Takip** (kilitlendikten 1 s sonra; dört senaryo): iki istasyon da 0,27 s'de buluyor, karelerin %100'ünde
 drone görüntüde. Merkezden sapma RMS 2,5–5,0 px (görüş alanı ±640 × ±400 px). Motor en çok 35° elektrik
-geride (adım kaçırma 180°'de), mil torku en çok 151 / 258 mN·m.
+geride (adım kaçırma 180°'de), mil torku en çok 143 / 258 mN·m.
 
 **Konum hatası** (3B RMS):
 
@@ -74,6 +74,12 @@ alıyor. Ölçüt, modeli bu kadar yanlış tahmin ettiğini yakalayabiliyor, ya
 
 **Kayış:** pan'da motor/3 ile eksen açısı arasındaki fark RMS 0,007–0,013°, en çok 0,08° (3,8 px). Enkoder
 çıkış milinde olduğu için bu fark ölçüme girmiyor; motor milinde olsaydı girerdi.
+
+**Güncel gövdeyle (1 Ocak 2027, `kayitlar/guncel_govde/`):** yukarıdaki sonuçlar ön tasarımın gövdesiyledir. Yalnız eksen
+ataletleri güncel gövdeninkine (pan 2,98·10⁻⁴, tilt 2,11·10⁻⁵ kg·m²) indirilince: konum hatası 10,5 mm (önce 10,6), 200 kurulumun
+ortancası 13,6 mm (önce 13,7); ilk tespitten 0,5 s sonrasından itibaren merkezden sapma 2,3–4,5 px (önce 2,5–5,0); mil torku en çok
+72 mN·m (önce 143). Yeniden üretmek için ortam değişkeni `BEYSTAR_GOVDE=guncel` ile `gimbal_takip.py sekiz rastgele uzak izgara`, sonra
+`ucgenleme.py` ve `kalibrasyon.py`. Dizüstünde Intel ekran kartı seçilirse yaklaşık 25 kat yavaştır; NVIDIA kartı seçilmelidir.
 
 ## Simülasyonun bulduğu tasarım ve yazılım sonuçları
 

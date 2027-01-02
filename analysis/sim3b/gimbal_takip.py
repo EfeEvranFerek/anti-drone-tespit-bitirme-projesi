@@ -31,7 +31,9 @@ from parcalar import D20, D60, EKSEN_MESAFESI, ENKODER, KAMERA, KAYIS, MOTOR, OR
 from sinif import ISTASYONLAR, kur, nisan
 
 KLASOR = Path(__file__).parent
-KAYIT = KLASOR / "kayitlar"
+GUNCEL_GOVDE = __import__("os").environ.get("BEYSTAR_GOVDE") == "guncel"    # bkz. govde.py
+KAYIT = KLASOR / "kayitlar" / ("guncel_govde" if GUNCEL_GOVDE else "")
+KAYIT.mkdir(parents=True, exist_ok=True)
 DT = 0.0001                  # fizik adımı (s): rotor–kayış modu ~600 Hz, onu rahat çözer
 KONTROL_DT = 0.001           # NUCLEO döngüsü
 W_PX, H_PX = 1280, 800
@@ -257,7 +259,7 @@ class Dizustu:
 # ---------------------------------------------------------------- drone yörüngesini tekrar oynatma
 class DroneOynatici:
     def __init__(self, senaryo):
-        d = np.loadtxt(KAYIT / f"drone_{senaryo}.csv", delimiter=",", skiprows=1)
+        d = np.loadtxt(KLASOR / "kayitlar" / f"drone_{senaryo}.csv", delimiter=",", skiprows=1)
         self.t = d[:, 0]; self.p = d[:, 1:4]; self.q = d[:, 7:11]
         self.sure = self.t[-1]
 
@@ -271,7 +273,15 @@ class DroneOynatici:
 def calistir(senaryo, video=False, tohum=3):
     kur()
     model = mujoco.MjModel.from_xml_path(str(KLASOR / "sahne.xml"))
+    if GUNCEL_GOVDE:
+        import govde
+        govde.uygula(model)
     model.opt.timestep = DT
+    # Görsel pervane kanatları (videolar için, 30 Ekim) burada dönmez ve tespitin bulduğu merkezi ~3 px yukarı
+    # çeker; kameranın gördüğü görüntüde gizlenir.
+    for g in range(model.ngeom):
+        if "kanat" in model.geom(g).name:
+            model.geom_rgba[g, 3] = 0
     data = mujoco.MjData(model)
     rng = np.random.default_rng(tohum)
     drone = DroneOynatici(senaryo)
